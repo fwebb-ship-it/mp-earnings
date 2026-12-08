@@ -1,4 +1,213 @@
 id,interest_hash,change_type,detected_at,old_value,new_value,member,category
+11767,706e31dc697c3f09d67f16cfd15419f7,new,2026-12-08T17:41:49.166877,,"Payment received on 03 December 2026 - £2,000.00",Richard Tice,ad_hoc_payments
+11768,c1112f4d5060eae53d4ba253f958d8b2,new,2026-12-08T17:41:49.166877,,Payment received on 04 December 2026 - £270.00,Carolyn Harris,ad_hoc_payments
+11769,ad9409e7a09667ee66006b46392f44ac,new,2026-12-08T17:41:49.166877,,Payment received on 03 December 2026 - £540.00,Matt Vickers,ad_hoc_payments
+11770,699308b3b78671c2405fc1797d1f8a18,new,2026-12-08T17:41:49.166877,,Payment received on 17 November 2026 - £650.00,Barry Gardiner,ad_hoc_payments
+11771,2e69445beaead68fc582faab6141f43a,new,2026-12-08T17:41:49.166877,,"Payment received on 24 November 2026 - £1,000.00",Barry Gardiner,ad_hoc_payments
+11772,017e681422ec8feeb86fb2fa5d78ee3a,new,2026-12-08T17:41:49.166877,,Payment received on 09 November 2026 - £153.28,Rachel Reeves,ad_hoc_payments
+11773,ae6159065997e75f69ac7e3c65c5268a,new,2026-12-08T17:41:49.166877,,Payment received on 17 November 2026 - £136.20,Rachel Reeves,ad_hoc_payments
+11774,3b1adf6b5700dec34fc38a1b046b444d,new,2026-12-08T17:41:49.166877,,"Payment received on 18 November 2026 - £40,000.00",Rachel Reeves,ad_hoc_payments
+11775,f2997dc863729dd81427d5256834f9b8,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £600.00,Sir Jeremy Wright,ad_hoc_payments
+11776,4380d93b11eadd8c961e001eaf953909,new,2026-12-08T17:41:49.166877,,Payment received on 20 November 2026 - £300.00,Paulette Hamilton,ad_hoc_payments
+11777,537dffcb775e2c24e56ca95aa4c455cf,new,2026-12-08T17:41:49.166877,,Payment received on 20 November 2026 - £270.00,Paulette Hamilton,ad_hoc_payments
+11778,10b2d03ea000613954dc35e3882cda7c,new,2026-12-08T17:41:49.166877,,"Payment received on 20 November 2026 - £1,640.00",Jess Phillips,ad_hoc_payments
+11779,ae5a57c4d4ba7fc840090d961b1f0860,new,2026-12-08T17:41:49.166877,,Payment received on 13 November 2026 - £640.00,Esther McVey,ad_hoc_payments
+11780,e5dd291270f77d34079c83bf4955e972,new,2026-12-08T17:41:49.166877,,"Payment received on 01 December 2026 - £2,166.66",Esther McVey,ad_hoc_payments
+11781,657d17edae3d6ab0ee8f906feb33c428,new,2026-12-08T17:41:49.166877,,"Payment received on 19 November 2026 - £3,000.00",Richard Tice,ad_hoc_payments
+11782,24893489e790b1fc15a05272c03dce09,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £250.00,Sir Iain Duncan Smith,ad_hoc_payments
+11783,8ad84e765b460e7784245cc1f3dcae9f,new,2026-12-08T17:41:49.166877,,"Payment received on 27 November 2026 - £4,000.00",Steve Barclay,ad_hoc_payments
+11784,1dff55e451a345f0271f7136e98942ea,new,2026-12-08T17:41:49.166877,,Payment received on 26 November 2026 - £760.00,Dame Harriett Baldwin,ad_hoc_payments
+11785,ddaaf1121465b3c71afa79241f860955,new,2026-12-08T17:41:49.166877,,"Payment received on 08 November 2026 - £1,000.00",Sir Mel Stride,ad_hoc_payments
+11786,756300928e810118bda1dd80f79028a4,new,2026-12-08T17:41:49.166877,,"Payment received on 06 November 2026 - £12,500.00",Sir Oliver Dowden,ad_hoc_payments
+11787,9edee6f7220751a74b99b35588c0ed67,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £17,226.72",Sir Geoffrey Cox,ad_hoc_payments
+11788,f71f52e9766c6c11098ba58f81d2a9fe,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £11,050.00",Sir Geoffrey Cox,ad_hoc_payments
+11789,ccbb1a97f9bd07498d8f0bc4dd738a29,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £60,000.00",Sir Geoffrey Cox,ad_hoc_payments
+11790,462c6eae54bb82df2f688c123277bf48,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £437.50,Dr Neil Shastri-Hurst,ad_hoc_payments
+11791,f87519ae684c972994d36dd45024c9ac,new,2026-12-08T17:41:49.166877,,"Ben Johnson - £10,000.00",Helen Whately,donations
+11792,69544db7f6d9d76b35955644b22a5223,new,2026-12-08T17:41:49.166877,,Michael Tandy - £999.98,Steff Aquarone,donations
+11793,fa7a3df05a1ee573d65796f4a9bcfd29,new,2026-12-08T17:41:49.166877,,"Peabody - £1,520.00",Margaret Mullane,donations
+11794,69f3c636259987346e25ac9bbb04f577,new,2026-12-08T17:41:49.166877,,"James Moore - £8,000.00",Ed Davey,donations
+11795,f765361c0932e0cf2436bcfcf8548418,new,2026-12-08T17:41:49.166877,,"Onecross Partners Ltd - £2,500.00",Ed Davey,donations
+11796,2e3ddb5f0054ed87dabc9eaaa6816592,new,2026-12-08T17:41:49.166877,,"Otium Services and Facilities Limited - £1,500.00",Mike Martin,donations
+11797,1ecac948f72ad4b1066d26f96b859e7e,new,2026-12-08T17:41:49.166877,,"Otium Services and Facilities Limited - £3,500.00",Mike Martin,donations
+11798,9cd4a44a4c9035cd90f0f8ed781c0282,new,2026-12-08T17:41:49.166877,,"Benjamin Higgins - £4,000.00",Freddie van Mierlo,donations
+11799,10fc7f7d39fad1bb47a0f6ff9ab35e7c,new,2026-12-08T17:41:49.166877,,"Alison Wedgwood - £5,000.00",Lucy Rigby,donations
+11800,f8241d92202e5c3436721fe806c53077,new,2026-12-08T17:41:49.166877,,"GBMW Ltd - £10,000.00",Sir Gavin Williamson,donations
+11801,17984ef3eafdb15764c935da2d980367,new,2026-12-08T17:41:49.166877,,"NAPIT Services Limited - £4,864.16",Steve Yemm,donations
+11802,955baa8bff4225a9b28a8cd188803091,new,2026-12-08T17:41:49.166877,,"Antony Harris - £1,500.00",Mike Martin,donations
+11803,42ff5e464ca53cb43448c4172cf9b458,new,2026-12-08T17:41:49.166877,,Antony Harris - £900.00,Mike Martin,donations
+11804,ff182645333a331a15a9c32041a0ba7b,new,2026-12-08T17:41:49.166877,,"Yuko Hasegawa - £1,500.00",Mike Martin,donations
+11805,740f8060a97d401e899cbc3fb5b5584a,new,2026-12-08T17:41:49.166877,,"British Society for Antimicrobial Chemotherapy - £2,520.00",Alistair Strathern,donations
+11806,58566debf2b544a46c5fba2b680843ea,new,2026-12-08T17:41:49.166877,,"UNISON - £2,205.00",Liz Twist,donations
+11807,f8a73f99fab3e0f28246c254b14ac42d,new,2026-12-08T17:41:49.166877,,"Alison Wedgwood - £5,000.00",Josh MacAlister,donations
+11808,38da95aef617cdec506294021c8c73f8,new,2026-12-08T17:41:49.166877,,"The British Society for Antimicrobial Chemotherapy - £2,402.19",Dr Danny Chambers,donations
+11809,bd5461f9dcba9e2c386d3c3d47249006,new,2026-12-08T17:41:49.166877,,"Telford Pride in Place Board - £3,798.39",Shaun Davies,donations
+11810,7ddebd5373ec46a9d1478cb388153c5e,new,2026-12-08T17:41:49.166877,,"Colin Shenton - £5,262.50",Mr Andrew Snowden,donations
+11811,9cdf5985701875a8e40e834c8ae4583d,new,2026-12-08T17:41:49.166877,,"Jeanne Davies - £7,500.00",Mr David Lammy,donations
+11812,37fc933ca37f50ed512bca6bf6ee0fa3,new,2026-12-08T17:41:49.166877,,"The Coalition for Global Prosperity (CGP) - £5,400.00",Alex Ballinger,donations
+11813,893f6238773d5e35cac1c19747b7c599,new,2026-12-08T17:41:49.166877,,Prosperity Institute - £900.00,Sir Mel Stride,gifts_uk
+11814,ac38c1e301eb350aa57a292f4f548431,new,2026-12-08T17:41:49.166877,,English National Opera - £200.10,Bambos Charalambous,gifts_uk
+11815,13d0abfc4fead91511181d75b822926b,new,2026-12-08T17:41:49.166877,,British Standards Institution - £300.00,Kirsteen Sullivan,gifts_uk
+11816,2671dc19c66ebd3ee8d9c4fef79e8c9f,new,2026-12-08T17:41:49.166877,,British Standards Institution - £122.00,Kirsteen Sullivan,gifts_uk
+11817,31f522610cb0644bf995b64f527f8040,new,2026-12-08T17:41:49.166877,,Telford Horsehay Steam Trust Company Limited - £400.00,Shaun Davies,gifts_uk
+11818,fd4a32a12c16a07cf41d76e7e3bc7ea9,new,2026-12-08T17:41:49.166877,,UK Finance - £498.00,David Burton-Sampson,gifts_uk
+11819,0c76c382bc3257a799b152761b497a97,new,2026-12-08T17:41:49.166877,,Offshore Energies UK - £720.00,Andrew Bowie,gifts_uk
+11820,cd9884d24f22a9bcb2b9ef64c1359810,new,2026-12-08T17:41:49.166877,,Canada-United Kingdom Council - £542.40,Dame Chi Onwurah,gifts_uk
+11821,6fdecebaabd9faa45bd609eb0c861ec4,new,2026-12-08T17:41:49.166877,,"Institute of Directors - £3,995.00",Amanda Martin,gifts_uk
+11822,3150d981a150db2f8ca5a8bc1ff3d113,new,2026-12-08T17:41:49.166877,,BBC - £135.00,Dr Ellie Chowns,gifts_uk
+11823,c76c81d2ca0aae1ba54993b7f7f80622,new,2026-12-08T17:41:49.166877,,BBC - £278.00,Dr Ellie Chowns,gifts_uk
+11824,f6f857d988dcff4d7c1072ec3c4d7b9a,new,2026-12-08T17:41:49.166877,,Rugby Football Union (RFU) - £352.00,Edward Morello,gifts_uk
+11825,ab53e59e19a1c091e2f492f2acd79b06,new,2026-12-08T17:41:49.166877,,BBC - £54.00,Dr Ellie Chowns,gifts_uk
+11826,f2c1d0a71a6e57c0bcc13ce3690af89e,new,2026-12-08T17:41:49.166877,,International visit to United States between 16 November 2026 and 21 November 2026,Paul Maskey,visits
+11827,3a438b0bd2767e0f03f7110ab74cc561,new,2026-12-08T17:41:49.166877,,International visit to Ghana between 18 November 2026 and 23 November 2026,Ms Abena Oppong-Asare,visits
+11828,fb56ba7b4b90a6583041a482213dd8a0,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 02 November 2026 and 04 November 2026,Dr Zubir Ahmed,visits
+11829,27e6ba8772f1833fcf5cb8c07b190dc1,new,2026-12-08T17:41:49.166877,,International visit to Jordan between 05 November 2026 and 10 November 2026,Dr Zubir Ahmed,visits
+11830,e713673552c31261f34b05fac2e47437,new,2026-12-08T17:41:49.166877,,International visit to Netherlands between 04 November 2026 and 06 November 2026,Tim Roca,visits
+11831,c33c6d6ec471148024dfcf476e4fde95,new,2026-12-08T17:41:49.166877,,International visit to Austria on 05 November 2026,Tom Tugendhat,visits
+11832,0b0daaf41a836aa4466c8acbabf99c64,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Kevin Hollinrake,visits
+11833,1f6ea094a7130206ecf8a7a3bb56c6d7,new,2026-12-08T17:41:49.166877,,International visit to Poland between 20 November 2026 and 22 November 2026,Mr David Lammy,visits
+11834,d95117141b4bf1022455b63ea9bc182b,new,2026-12-08T17:41:49.166877,,International visit to Germany between 04 November 2026 and 06 November 2026,Calum Miller,visits
+11835,f4bdda6745bb34a2620915b94c6fa3b0,new,2026-12-08T17:41:49.166877,,International visit to Mexico between 16 November 2026 and 20 November 2026,Jeremy Corbyn,visits
+11836,20ee8bcce8f4b86caff10aa0fa40aaef,new,2026-12-08T17:41:49.166877,,International visit to Turkey between 09 November 2026 and 12 November 2026,Shockat Adam,visits
+11837,751b5d542cf93cc512cd0ec0c9a53d39,new,2026-12-08T17:41:49.166877,,International visit to United States between 06 October 2026 and 08 October 2026,Gareth Davies,visits
+11838,9666945393f893d5a17fad50189c9890,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Jerome Mayhew,visits
+11839,43ad7e963c6d1d1dabbc8f791bc800d3,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Dr Caroline Johnson,visits
+11840,9e5a2839d600c97b6207b3c364041760,new,2026-12-08T17:41:49.166877,,International visit to Germany between 04 November 2026 and 06 November 2026,David Reed,visits
+11841,ff41231874e66eebc1c763ed62aa9c1b,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 11 November 2026,Mohammad Yasin,visits
+11842,92b7545c339a42132932e019de18526e,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 04 November 2026,Alan Gemmell,visits
+11843,fc0b1292d8b69cee6a31c4aa4444cd35,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Dr Andrew Murrison,visits
+11844,e70dc36f28ec8dd342c738a93ecf16f1,new,2026-12-08T17:41:49.166877,,International visit to Bahrain between 30 October 2026 and 02 November 2026,Dr Zubir Ahmed,visits
+11845,1b44d55571b089223a94ba4a96595113,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 04 November 2026,Sadik Al-Hassan,visits
+11846,5ff18deb402173c7be27dae5795347f8,new,2026-12-08T17:41:49.166877,,International visit to Kenya between 15 November 2026 and 18 November 2026,David Mundell,visits
+11847,b4ade2c1246fa04d359f725c78874c16,new,2026-12-08T17:41:49.166877,,International visit to France between 28 October 2026 and 29 October 2026,Tom Tugendhat,visits
+11848,29c251480743003710836182204bdc8d,new,2026-12-08T17:41:49.166877,,International visit to Bahrain between 29 October 2026 and 01 November 2026,Priti Patel,visits
+11849,926f30ce537c0890c48de26a5c7533be,new,2026-12-08T17:41:49.166877,,International visit to Guyana between 29 October 2026 and 01 November 2026,Mr David Lammy,visits
+11850,77378960c6b84ad5f666957780f75479,new,2026-12-08T17:41:49.166877,,International visit to United States between 25 October 2026 and 03 November 2026,Mr David Lammy,visits
+11851,80361140d7cba1d4ceca535e84cf4816,new,2026-12-08T17:41:49.166877,,Shares in NW Holiday Limited,Louise Haigh,shareholdings
+11852,e68ef6cc9b4d204b67c876a7ab87c408,new,2026-12-08T17:41:49.166877,,Member of the Executive Committee of the British Group of the Inter-Parliamentary Union (BGIPU). This is an unpaid role.,Mr Gagan Mohindra,miscellaneous
+11853,4f04a9d8d2e23ace2d1c1e1b34f13bef,new,2026-12-08T17:41:49.166877,,Executive Member of the British Group of the Inter-parliamentary union. This is an unpaid role.,Kate Osamor,miscellaneous
+11854,ff851a830830e46d46f71f712554dc00,new,2026-12-08T17:41:49.166877,,Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.,Mrs Sharon Hodgson,miscellaneous
+11855,d3912e67486219192015e85f3a044588,new,2026-12-08T17:41:49.166877,,I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.,Martin Wrigley,miscellaneous
+11856,d43f01bf038433537a36a91af358eb57,new,2026-12-08T17:41:49.166877,,Significant formal unpaid role as a member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.,Pam Cox,miscellaneous
+11857,089a7cc3aa406e9af1b2f245b2d7fc9c,new,2026-12-08T17:41:49.166877,,Director and Interim Chair of Labour Climate and Environment Forum (LCEF). This is an unpaid role.,Kerry McCarthy,miscellaneous
+11858,b01bc97ccdbc50cb93fb8c2840d34b7b,new,2026-12-08T17:41:49.166877,,Member of the Boulevard and St Andrews Pride in Place Board. This is an unpaid role.,Emma Hardy,miscellaneous
+11859,728ea7dfb258789dca3b41e7c6f87444,new,2026-12-08T17:41:49.166877,,"Patron of Proud St Albans, which promotes equality, inclusion and community cohesion, and works to make St Albans a welcoming and prejudice-free place for all residents.",Daisy Cooper,miscellaneous
+11860,8fda4ccdee01c67e9bdb560d377b7b56,new,2026-12-08T17:41:49.166877,,Company NW Holiday Ltd registered in relation to a planned property purchase that did not proceed. Application to disolve the comapny was made on 16 May 2026.,Louise Haigh,miscellaneous
+11861,6726542d40157372be3c1a16735076e4,new,2026-12-08T17:41:49.166877,,Chair of the Global Menopause Caucus. This is an unpaid role.,Carolyn Harris,miscellaneous
+11862,ac04d59961d54e948eaf9ec629a32a9d,new,2026-12-08T17:41:49.166877,,Member of Felixstowe West Pride in Place Board in my constituency. This is an unpaid role.,Jenny Riddell-Carpenter,miscellaneous
+11863,1e850b8092c20cef376acf5c82be53ac,new,2026-12-08T17:41:49.166877,,Member of UK delegation to NATO Parliamentary Assembly,Amanda Martin,miscellaneous
+11864,6a9e6cec284806911ee513c3832bf36c,new,2026-12-08T17:41:49.166877,,"I was elected as Chair of the Labour Rural Research Group (LRRG), a formally constituted group within the Labour Party focused on rural policy development and advocacy. This was an unpaid role which ended on 22/11/2026. I provided strategic direction for the group and oversaw its external engagement and staffing support arrangements.",Jenny Riddell-Carpenter,miscellaneous
+11865,b77d0b21d9e18b8bd94826cb8a3e3e8c,new,2026-12-08T17:41:49.166877,,"Chair of the Industry First Group (a small group of MPs, former MPs and industry experts researching and producing reports on industrial competitiveness). Hanover Communications is appointed by the Commission to provide Secretariat duties, but Commissioners are not part of a formal contractual arrangement and do not appoint Hanover.",Henry Tufnell,miscellaneous
+11866,fab97cd0fe7b87eea97a604285cce68d,new,2026-12-08T17:41:49.166877,,A member of the Greater Carlton Pride in Place Board (formerly Carlton Town Board). This is an unpaid role.,Michael Payne,miscellaneous
+11867,d5a04e85e44adca060c2216c2eda0b61,new,2026-12-08T17:41:49.166877,,"Trustee treasurer of Loaves of Love (charity status gained in August 2026, Charity number: 1219407)",Amanda Martin,miscellaneous
+11868,de6ced3c7fea454e7f80a6b309ac08b4,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £250.00,Sir Iain Duncan Smith,overall
+11869,73fe090830bfde756350ded2a9bc456b,new,2026-12-08T17:41:49.166877,,"Payment received on 01 December 2026 - £2,166.66",Esther McVey,overall
+11870,2cfa3b470064bb40f70357c9c98f9d0c,new,2026-12-08T17:41:49.166877,,Payment received on 13 November 2026 - £640.00,Esther McVey,overall
+11871,e4ae7ada2cd231f135d097c6cf0f0081,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £437.50,Dr Neil Shastri-Hurst,overall
+11872,251dbb57de3c41289e7ae71ff6df8ad6,new,2026-12-08T17:41:49.166877,,"Trustee treasurer of Loaves of Love (charity status gained in August 2026, Charity number: 1219407)",Amanda Martin,overall
+11873,98e946ac12549df672dd7bfbbdcdf835,new,2026-12-08T17:41:49.166877,,A member of the Greater Carlton Pride in Place Board (formerly Carlton Town Board). This is an unpaid role.,Michael Payne,overall
+11874,2083777612a258b428ced56e02a9258c,new,2026-12-08T17:41:49.166877,,Payment received on 04 December 2026 - £270.00,Carolyn Harris,overall
+11875,4ef74343211274b5e0f6f97861a5dae4,new,2026-12-08T17:41:49.166877,,"Chair of the Industry First Group (a small group of MPs, former MPs and industry experts researching and producing reports on industrial competitiveness). Hanover Communications is appointed by the Commission to provide Secretariat duties, but Commissioners are not part of a formal contractual arrangement and do not appoint Hanover.",Henry Tufnell,overall
+11876,7b9f23b0bf15df47aaa80b2b01c24936,new,2026-12-08T17:41:49.166877,,Payment received on 17 November 2026 - £650.00,Barry Gardiner,overall
+11877,ae584fe429f2a6171ac28019df336c18,new,2026-12-08T17:41:49.166877,,Payment received on 20 November 2026 - £300.00,Paulette Hamilton,overall
+11878,b2958200d9683297990f86b0674696bf,new,2026-12-08T17:41:49.166877,,Payment received on 20 November 2026 - £270.00,Paulette Hamilton,overall
+11879,e52d6ee1cedd5af0d54c2787f1b448b9,new,2026-12-08T17:41:49.166877,,"Payment received on 27 November 2026 - £4,000.00",Steve Barclay,overall
+11880,35d11561777a37774cf3b1feab35442f,new,2026-12-08T17:41:49.166877,,"Payment received on 24 November 2026 - £1,000.00",Barry Gardiner,overall
+11881,73c9ea4709b06423ef0ef3752cd8b3be,new,2026-12-08T17:41:49.166877,,"I was elected as Chair of the Labour Rural Research Group (LRRG), a formally constituted group within the Labour Party focused on rural policy development and advocacy. This was an unpaid role which ended on 22/11/2026. I provided strategic direction for the group and oversaw its external engagement and staffing support arrangements.",Jenny Riddell-Carpenter,overall
+11882,85033bba2ce00fa3b37b4f510c1b6f75,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £11,050.00",Sir Geoffrey Cox,overall
+11883,2ca7ca9afcbbae83b24bb5d0f017993b,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £60,000.00",Sir Geoffrey Cox,overall
+11884,e22437e6f2173a70d095308cad4b3529,new,2026-12-08T17:41:49.166877,,"Payment received on 06 November 2026 - £12,500.00",Sir Oliver Dowden,overall
+11885,8c1259434b4900990fea52b22b7ca5db,new,2026-12-08T17:41:49.166877,,"The Coalition for Global Prosperity (CGP) - £5,400.00",Alex Ballinger,overall
+11886,22bf4c4f1540c751c930f87d85c0711e,new,2026-12-08T17:41:49.166877,,"Payment received on 01 November 2026 - £17,226.72",Sir Geoffrey Cox,overall
+11887,ba02cd76806471f090fe4aa60bc91c1c,new,2026-12-08T17:41:49.166877,,"Payment received on 20 November 2026 - £1,640.00",Jess Phillips,overall
+11888,f1bd6353ff18e133e6917d3f6693f663,new,2026-12-08T17:41:49.166877,,Payment received on 09 November 2026 - £153.28,Rachel Reeves,overall
+11889,4e63cbc525bd527ea5193afa0f54b465,new,2026-12-08T17:41:49.166877,,Payment received on 17 November 2026 - £136.20,Rachel Reeves,overall
+11890,2060dfcb41ca0e9e9bdb438a57e0b90a,new,2026-12-08T17:41:49.166877,,"Payment received on 18 November 2026 - £40,000.00",Rachel Reeves,overall
+11891,f3fb82b35ab1ec31574e9d7134e97895,new,2026-12-08T17:41:49.166877,,BBC - £54.00,Dr Ellie Chowns,overall
+11892,1c52f4d116f4bed41ff3593cd4e0e33e,new,2026-12-08T17:41:49.166877,,BBC - £135.00,Dr Ellie Chowns,overall
+11893,6754c81f050f9a9f0029810bc4064064,new,2026-12-08T17:41:49.166877,,BBC - £278.00,Dr Ellie Chowns,overall
+11894,132845d483863315934a77a0cb76d4ac,new,2026-12-08T17:41:49.166877,,International visit to Bahrain between 29 October 2026 and 01 November 2026,Priti Patel,overall
+11895,7c78c2b84ea554136747bcea4cdb3664,new,2026-12-08T17:41:49.166877,,"UNISON - £2,205.00",Liz Twist,overall
+11896,f0705f6377a23d0aed95359d9dbe3df0,new,2026-12-08T17:41:49.166877,,"Telford Pride in Place Board - £3,798.39",Shaun Davies,overall
+11897,6ee83ec002aa8bf8c00fd28ccac35266,new,2026-12-08T17:41:49.166877,,"Alison Wedgwood - £5,000.00",Lucy Rigby,overall
+11898,620a74a20358d4d90cdc591fd69199d5,new,2026-12-08T17:41:49.166877,,"Colin Shenton - £5,262.50",Mr Andrew Snowden,overall
+11899,16a4e00704f168ec4fdd9c0305e2158a,new,2026-12-08T17:41:49.166877,,International visit to Guyana between 29 October 2026 and 01 November 2026,Mr David Lammy,overall
+11900,4d343e49fb12108b382eb169aa1a8c8f,new,2026-12-08T17:41:49.166877,,Rugby Football Union (RFU) - £352.00,Edward Morello,overall
+11901,c711266de1a1ce7e90b5b7a4703599d9,new,2026-12-08T17:41:49.166877,,International visit to United States between 25 October 2026 and 03 November 2026,Mr David Lammy,overall
+11902,3372cb449e8c2dfffef4b8bb3f4d069d,new,2026-12-08T17:41:49.166877,,"Jeanne Davies - £7,500.00",Mr David Lammy,overall
+11903,0cc07ef9789c49888a1e4cc627e95de8,new,2026-12-08T17:41:49.166877,,"British Society for Antimicrobial Chemotherapy - £2,520.00",Alistair Strathern,overall
+11904,83deac8339605f7cf5eb5b4dfb3999c8,new,2026-12-08T17:41:49.166877,,International visit to Poland between 20 November 2026 and 22 November 2026,Mr David Lammy,overall
+11905,4e135f2573917f3cd36491d045c3f84f,new,2026-12-08T17:41:49.166877,,International visit to Kenya between 15 November 2026 and 18 November 2026,David Mundell,overall
+11906,7f3cb8adef978c1a75814c595ad90ed9,new,2026-12-08T17:41:49.166877,,"Alison Wedgwood - £5,000.00",Josh MacAlister,overall
+11907,271d80f9d0f380c39a80a9ab5f95149a,new,2026-12-08T17:41:49.166877,,International visit to France between 28 October 2026 and 29 October 2026,Tom Tugendhat,overall
+11908,ef61f03aac17130949cb9b348aa41539,new,2026-12-08T17:41:49.166877,,"The British Society for Antimicrobial Chemotherapy - £2,402.19",Dr Danny Chambers,overall
+11909,739d1a0f4bd4665876a56154ea0ed842,new,2026-12-08T17:41:49.166877,,"GBMW Ltd - £10,000.00",Sir Gavin Williamson,overall
+11910,3c8ce3fc0c8726f4a79a5f220b015e4c,new,2026-12-08T17:41:49.166877,,"NAPIT Services Limited - £4,864.16",Steve Yemm,overall
+11911,1177b33f4405ddb77dc74bc41cd12e00,new,2026-12-08T17:41:49.166877,,Speaking Engagement - Helical Plc,Dame Harriett Baldwin,overall
+11912,20acb1f9d855e0579cc8be446f5d8a2f,new,2026-12-08T17:41:49.166877,,Payment received on 26 November 2026 - £760.00,Dame Harriett Baldwin,overall
+11913,0af4e21e4adc7bffcb10673713684c86,new,2026-12-08T17:41:49.166877,,"Institute of Directors - £3,995.00",Amanda Martin,overall
+11914,cce0dbcf966a4ff6dd3fcb7159bcea1a,new,2026-12-08T17:41:49.166877,,Member of UK delegation to NATO Parliamentary Assembly,Amanda Martin,overall
+11915,8bcfca872a4a97c0ecf36b40877af9cf,new,2026-12-08T17:41:49.166877,,Speaking engagement - Horizon Centre for Public Innovation,Sir Mel Stride,overall
+11916,ed98fc9ebb5ae4c1504cc32e56ddec4e,new,2026-12-08T17:41:49.166877,,"Payment received on 08 November 2026 - £1,000.00",Sir Mel Stride,overall
+11917,44f3caa2fc165f37dd815fb7d0360442,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 04 November 2026,Sadik Al-Hassan,overall
+11918,eaa971341d2c339fa10f876168bbc652,new,2026-12-08T17:41:49.166877,,Antony Harris - £900.00,Mike Martin,overall
+11919,981cd857b78950975aa8c329dcd462b2,new,2026-12-08T17:41:49.166877,,"Antony Harris - £1,500.00",Mike Martin,overall
+11920,e5a6dd94cfb92e1c5f49061390ac3f07,new,2026-12-08T17:41:49.166877,,"Yuko Hasegawa - £1,500.00",Mike Martin,overall
+11921,56b3e45e9a0f7a6e3ab08c6cb5f6752f,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 11 November 2026,Mohammad Yasin,overall
+11922,6ff174498e0f229fa5499c88dd16e0ee,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 01 November 2026 and 04 November 2026,Alan Gemmell,overall
+11923,35ffc413fd2d944cf2b6f729b3f8208c,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Dr Andrew Murrison,overall
+11924,31fe9335a66cec452b784ef6d010c141,new,2026-12-08T17:41:49.166877,,International visit to Bahrain between 30 October 2026 and 02 November 2026,Dr Zubir Ahmed,overall
+11925,e9dc05b7663462ef5d81c0a5aef7305a,new,2026-12-08T17:41:49.166877,,Offshore Energies UK - £720.00,Andrew Bowie,overall
+11926,a08aa1c3d73243a890785f09fbadf7e3,new,2026-12-08T17:41:49.166877,,Member of Felixstowe West Pride in Place Board in my constituency. This is an unpaid role.,Jenny Riddell-Carpenter,overall
+11927,1bcd86a3be1cf0952715386e50dbc8b2,new,2026-12-08T17:41:49.166877,,Canada-United Kingdom Council - £542.40,Dame Chi Onwurah,overall
+11928,5d660a736fd19fd857b98857445546f7,new,2026-12-08T17:41:49.166877,,International visit to United States between 16 November 2026 and 21 November 2026,Paul Maskey,overall
+11929,f5165793680843f8f58209a2643caada,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Jerome Mayhew,overall
+11930,b6f3c9e7fa8506218a96a86026a62c31,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Dr Caroline Johnson,overall
+11931,5f74696d41eeb960c2188c9fe942a861,new,2026-12-08T17:41:49.166877,,International visit to Germany between 04 November 2026 and 06 November 2026,David Reed,overall
+11932,b5ba5167f9a7975969f42dacda34ce60,new,2026-12-08T17:41:49.166877,,Speaking Engagement - Mouradian Foundation,Richard Tice,overall
+11933,da713bb6f6cdabd1634d76e0f11bca38,new,2026-12-08T17:41:49.166877,,"Payment received on 19 November 2026 - £3,000.00",Richard Tice,overall
+11934,7361bf26aeb290ca2a9e25d249fa3c80,new,2026-12-08T17:41:49.166877,,International visit to Turkey between 09 November 2026 and 12 November 2026,Shockat Adam,overall
+11935,367d616567c7782ec3e645d58e34dcc1,new,2026-12-08T17:41:49.166877,,Company NW Holiday Ltd registered in relation to a planned property purchase that did not proceed. Application to disolve the comapny was made on 16 May 2026.,Louise Haigh,overall
+11936,fbf63321345fb6d865b79fda5a12d22e,new,2026-12-08T17:41:49.166877,,Shares in NW Holiday Limited,Louise Haigh,overall
+11937,2106da6996b2e750ea37ed53f769ac9c,new,2026-12-08T17:41:49.166877,,Chair of the Global Menopause Caucus. This is an unpaid role.,Carolyn Harris,overall
+11938,4fa17f631c5321e5e6d8c1e98c665f45,new,2026-12-08T17:41:49.166877,,"Benjamin Higgins - £4,000.00",Freddie van Mierlo,overall
+11939,9dacbb1a7906604ed967d4b10dd20396,new,2026-12-08T17:41:49.166877,,International visit to United States between 06 October 2026 and 08 October 2026,Gareth Davies,overall
+11940,ce2b99d6a60d8755920eceb35b3bebc2,new,2026-12-08T17:41:49.166877,,Telford Horsehay Steam Trust Company Limited - £400.00,Shaun Davies,overall
+11941,9ec4c8e3abc7b30642774e9dd00e5fce,new,2026-12-08T17:41:49.166877,,International visit to Mexico between 16 November 2026 and 20 November 2026,Jeremy Corbyn,overall
+11942,10561bbee83e6f8373fdf640585619a7,new,2026-12-08T17:41:49.166877,,International visit to Germany between 04 November 2026 and 06 November 2026,Calum Miller,overall
+11943,663a8060d065ad6ba23c424d718adfc7,new,2026-12-08T17:41:49.166877,,"Otium Services and Facilities Limited - £1,500.00",Mike Martin,overall
+11944,ec89afb51dfe993707d33a7f6c58900d,new,2026-12-08T17:41:49.166877,,"Otium Services and Facilities Limited - £3,500.00",Mike Martin,overall
+11945,38ad1a54279b0d19576240f998b15371,new,2026-12-08T17:41:49.166877,,Writing articles - The Telegraph,Sir Jeremy Wright,overall
+11946,f118df0f8f7ce4caa3dbddce2d7cb7bd,new,2026-12-08T17:41:49.166877,,Payment received on 24 November 2026 - £600.00,Sir Jeremy Wright,overall
+11947,5449d70a5a97c798c3ca8be4d7deea1a,new,2026-12-08T17:41:49.166877,,International visit to Ghana between 18 November 2026 and 23 November 2026,Ms Abena Oppong-Asare,overall
+11948,a602d776c9cb416898b1a61b33d4fb59,new,2026-12-08T17:41:49.166877,,UK Finance - £498.00,David Burton-Sampson,overall
+11949,a58c9c1091f12d704e3ea1cd85e64dd7,new,2026-12-08T17:41:49.166877,,Executive Member of the British Group of the Inter-parliamentary union. This is an unpaid role.,Kate Osamor,overall
+11950,dcd0ebd6ccf2f6f217a41c3c29938e7f,new,2026-12-08T17:41:49.166877,,"Patron of Proud St Albans, which promotes equality, inclusion and community cohesion, and works to make St Albans a welcoming and prejudice-free place for all residents.",Daisy Cooper,overall
+11951,68832bf29d8f4e8be5a58e43e88b0de3,new,2026-12-08T17:41:49.166877,,I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.,Martin Wrigley,overall
+11952,ccad1dd103e93e23a8ddb100dc23dc12,new,2026-12-08T17:41:49.166877,,International visit to Iraq between 02 November 2026 and 04 November 2026,Dr Zubir Ahmed,overall
+11953,7d0e8bfe44dcd32f15efb50ebe616008,new,2026-12-08T17:41:49.166877,,International visit to Jordan between 05 November 2026 and 10 November 2026,Dr Zubir Ahmed,overall
+11954,6d5e6cd0fabb4708f767c2f40d51a22a,new,2026-12-08T17:41:49.166877,,International visit to Netherlands between 04 November 2026 and 06 November 2026,Tim Roca,overall
+11955,1e593f768e877a76ad9be8e28ed568ad,new,2026-12-08T17:41:49.166877,,International visit to Austria on 05 November 2026,Tom Tugendhat,overall
+11956,f43f0a5d35f97e6e7deefa9d47fc36d1,new,2026-12-08T17:41:49.166877,,International visit to Israel between 09 November 2026 and 13 November 2026,Kevin Hollinrake,overall
+11957,90d318ec913548623e7bdc9e8d68e603,new,2026-12-08T17:41:49.166877,,Significant formal unpaid role as a member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.,Pam Cox,overall
+11958,75cbb5ea8630e61d9e5eba5204e27d43,new,2026-12-08T17:41:49.166877,,English National Opera - £200.10,Bambos Charalambous,overall
+11959,8493d37ce57356f6743cc939b51d12d2,new,2026-12-08T17:41:49.166877,,Media Appearance - ITN,Matt Vickers,overall
+11960,d6d608be8a217745fb78065cd8a83573,new,2026-12-08T17:41:49.166877,,Payment received on 03 December 2026 - £540.00,Matt Vickers,overall
+11961,981db5441769cebaa6eb4649b72bcbf6,new,2026-12-08T17:41:49.166877,,Director and Interim Chair of Labour Climate and Environment Forum (LCEF). This is an unpaid role.,Kerry McCarthy,overall
+11962,9754b00cc097808193addbe002b6798c,new,2026-12-08T17:41:49.166877,,"James Moore - £8,000.00",Ed Davey,overall
+11963,4c7f0d6099e08d51056b59ae5bae5014,new,2026-12-08T17:41:49.166877,,British Standards Institution - £300.00,Kirsteen Sullivan,overall
+11964,265e0b75408a5b0c96a47adc940f7c6f,new,2026-12-08T17:41:49.166877,,"Onecross Partners Ltd - £2,500.00",Ed Davey,overall
+11965,f6ea60b6d924064bb27e1e980c0d467c,new,2026-12-08T17:41:49.166877,,British Standards Institution - £122.00,Kirsteen Sullivan,overall
+11966,d828f0483a965902fc508e9782aa9760,new,2026-12-08T17:41:49.166877,,Member of the Boulevard and St Andrews Pride in Place Board. This is an unpaid role.,Emma Hardy,overall
+11967,9adbb0394177514568cf57fe562fa32e,new,2026-12-08T17:41:49.166877,,Member of the Executive Committee of the British Group of the Inter-Parliamentary Union (BGIPU). This is an unpaid role.,Mr Gagan Mohindra,overall
+11968,d41600daef9636651852cd684a8345c0,new,2026-12-08T17:41:49.166877,,Non executive director - Global Physical Commodities,Mark Garnier,overall
+11969,915db9ce1d735b995f289945a38c3b9d,new,2026-12-08T17:41:49.166877,,Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.,Mrs Sharon Hodgson,overall
+11970,5a8cdd53bebefb9eb2f134bd7c358bbf,new,2026-12-08T17:41:49.166877,,"Ben Johnson - £10,000.00",Helen Whately,overall
+11971,e36f847619be481e844f9dbbf9a941dd,new,2026-12-08T17:41:49.166877,,Prosperity Institute - £900.00,Sir Mel Stride,overall
+11972,f7ceae4fba3389e45f89fc204e076d0f,new,2026-12-08T17:41:49.166877,,Speaking Engagement - The Newcore Foundation,Richard Tice,overall
+11973,eb93e6cd65726c9d24272d3b4fedaf83,new,2026-12-08T17:41:49.166877,,"Payment received on 03 December 2026 - £2,000.00",Richard Tice,overall
+11974,b4035c8325c251067ad626ecf4f689a2,new,2026-12-08T17:41:49.166877,,"Peabody - £1,520.00",Margaret Mullane,overall
+11975,2646e2572fa3e7e91c6ac10df3469d56,new,2026-12-08T17:41:49.166877,,Michael Tandy - £999.98,Steff Aquarone,overall
 11553,4ca7f823cdc76be66216f25c5d01f911,new,2026-11-24T16:59:21.327715,,Payment received on 28 October 2026 - £918.31,Tony Vaughan,ad_hoc_payments
 11554,b4d188261ae84bdce824b25b32addc20,new,2026-11-24T16:59:21.327715,,"Payment received on 03 November 2026 - £29,490.40",Tony Vaughan,ad_hoc_payments
 11555,432d2b1261e2eeac1d84e959a3cd94b2,new,2026-11-24T16:59:21.327715,,Payment received on 10 November 2026 - £950.90,Tony Vaughan,ad_hoc_payments
@@ -290,212 +499,3 @@ id,interest_hash,change_type,detected_at,old_value,new_value,member,category
 11396,e745064b58bc85fa67310d415b52d619,new,2026-11-10T14:22:49.999118,,BPI Public Affairs - £900.00,Liz Twist,gifts_uk
 11397,8355f2ad519f235a006739445427f83a,new,2026-11-10T14:22:49.999118,,David James Wealth - £950.00,Sir Oliver Dowden,gifts_uk
 11398,fbb5db814da1b5ee2ea72d84d301b599,new,2026-11-10T14:22:49.999118,,Rachel Mallows - £420.00,Mike Reader,gifts_uk
-11399,b043cfc645c87001a5b6767df6569497,new,2026-11-10T14:22:49.999118,,Gateshead College - £375.00,Mrs Sharon Hodgson,gifts_uk
-11400,0f61af48206f6dd6d848c4d6f2b2192a,new,2026-11-10T14:22:49.999118,,Portsmouth Community Football Club - £450.00,Amanda Martin,gifts_uk
-11401,a5be424fb17dfa4fad9771cd1c97a422,new,2026-11-10T14:22:49.999118,,Airbus Helicopters UK Limited - £550.00,Calum Miller,gifts_uk
-11402,a853ddcc43286e7a9b2416bac3ac73d4,new,2026-11-10T14:22:49.999118,,"August Ltd - £7,775.00",Catherine Fookes,gifts_uk
-11403,a86912edd98b0620276ab34f01c38bf4,new,2026-11-10T14:22:49.999118,,"Reset Tech UK - £48,576.00",Jess Asato,gifts_uk
-11404,2b6819d8709e5c86aa674afe96f7d6d1,new,2026-11-10T14:22:49.999118,,"Prosperity Institute - £6,990.85",Suella Braverman,gifts_uk
-11405,69bf6171b10f7a4725be65ab61093bde,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Dr Beccy Cooper,visits
-11406,0e483788a08e3f0c8be39f12824e33ba,new,2026-11-10T14:22:49.999118,,International visit to Armenia between 12 October 2026 and 23 October 2026,Barry Gardiner,visits
-11407,ba6a056cc6a44347bf92fb1364db1c8d,new,2026-11-10T14:22:49.999118,,International visit to India between 06 October 2026 and 09 October 2026,Tom Tugendhat,visits
-11408,6da581167aa24383dbd15105ac941959,new,2026-11-10T14:22:49.999118,,International visit to Iceland between 08 October 2026 and 10 October 2026,George Freeman,visits
-11409,f576398acaf0e93b196a88eb68fa32a8,new,2026-11-10T14:22:49.999118,,International visit to France between 18 October 2026 and 20 October 2026,Clive Lewis,visits
-11410,c487be88f40f24dd2d8cf80f0c6e1b49,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Michael Payne,visits
-11411,bf09334f50537f90bad4068e77b642d3,new,2026-11-10T14:22:49.999118,,International visit to Bangladesh between 01 October 2026 and 07 October 2026,Dr Rupa Huq,visits
-11412,4cda84a90bd8343fdef24d701b5a748a,new,2026-11-10T14:22:49.999118,,International visit to Jordan between 26 September 2026 and 02 October 2026,George Freeman,visits
-11413,e5fa5ca087b746219ee96b0a6b9cf51d,new,2026-11-10T14:22:49.999118,,International visit to Qatar between 17 October 2026 and 23 October 2026,Mark Pritchard,visits
-11414,62dcb091df6e61e5ee62441700354ae9,new,2026-11-10T14:22:49.999118,,International visit to Germany between 22 October 2026 and 24 October 2026,Mr Richard Holden,visits
-11415,a2e4df71bcc7294dc7bd89c4a80176e8,new,2026-11-10T14:22:49.999118,,International visit to Indonesia between 04 October 2026 and 09 October 2026,Rushanara Ali,visits
-11416,7f44929459d777a4a303beb517a71584,new,2026-11-10T14:22:49.999118,,International visit to Cyprus between 09 October 2026 and 12 October 2026,Bambos Charalambous,visits
-11417,248ec133285d78f2912f954f749ec0c6,new,2026-11-10T14:22:49.999118,,International visit to Bangladesh between 02 October 2026 and 08 October 2026,David Mundell,visits
-11418,3fadc7f91d206e129d03ed2ac35c0b76,new,2026-11-10T14:22:49.999118,,International visit to Indonesia between 04 October 2026 and 11 October 2026,Graham Stuart,visits
-11419,5113f863a6f5c2aa369e09e34981a9df,new,2026-11-10T14:22:49.999118,,International visit to Mexico between 12 October 2026 and 16 October 2026,Jeremy Corbyn,visits
-11420,4bdb47cfd360af34c6e3dadf1173e11a,new,2026-11-10T14:22:49.999118,,International visit to India between 03 October 2026 and 06 October 2026,Mr David Lammy,visits
-11421,f85b8a2dec2aff29a73278d58060767f,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Dr Danny Chambers,visits
-11422,7b405726f067c02329f35cf9babd3417,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Mr Tanmanjeet Singh Dhesi,visits
-11423,c6966ba1dd7f60fc1aa209c21a8fa6d5,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Oliver Ryan,visits
-11424,dc914b6b2bc537da1ae62142b79bcca2,new,2026-11-10T14:22:49.999118,,Sponsorship for a Pre Diwali Reception on 30 October 2026 that was below the threshold for registration under Category 2,Baggy Shanker,miscellaneous
-11425,4e5d8cbed4ed48c44ed275f9f8c85401,new,2026-11-10T14:22:49.999118,,President of the Association of Liberal Democrat Councillors and Campaigners. This is an unpaid role.,Zöe Franklin,miscellaneous
-11426,8e6820643b55aa467ffd7f0b20865e54,new,2026-11-10T14:22:49.999118,,Governor of Parliament Hill School,Sagal Abdi-Wali,miscellaneous
-11427,1397c33ff46d8b6d566b4c93168f3309,new,2026-11-10T14:22:49.999118,,Unpaid Member of Camden Council. (The allowances have been waived.),Sagal Abdi-Wali,miscellaneous
-11428,c1310e70fb345072ab92716738c737fe,new,2026-11-10T14:22:49.999118,,Trustee for the Human Trafficking Foundation charity,Chris Murray,miscellaneous
-11429,bf37442ba5ed5c0e47ea6947a7b89b3f,new,2026-11-10T14:22:49.999118,,Member of the Sandown Town of Culture Board. This is an unpaid role.,Joe Robertson,miscellaneous
-11430,ed5797e97121af8e37704e9de326f289,new,2026-11-10T14:22:49.999118,,Member of Ryde Neighbourhood Board. Ex-officio unpaid role.,Joe Robertson,miscellaneous
-11431,c8ba9951ec4f680b00bed2dba6b23290,new,2026-11-10T14:22:49.999118,,"My husband, Marc Francis, works for Habinteg, a Housing Association which builds and campaigns for more accessible housing.",Rachel Blake,miscellaneous
-11432,07f2ac99bd9498d425243c5322c6e45e,new,2026-11-10T14:22:49.999118,,Trustee of family lifestyle trust,Jessica Toale,miscellaneous
-11433,4280869579214cfeca600db5d6b34c96,new,2026-11-10T14:22:49.999118,,Payment received on 14 October 2026 - £250.00,Sir Iain Duncan Smith,overall
-11434,f863be9195a71144f573e4aec3c1aa3b,new,2026-11-10T14:22:49.999118,,"Payment received on 03 November 2026 - £2,166.66",Esther McVey,overall
-11435,8b21479653e6d39077c8afe3472e7800,new,2026-11-10T14:22:49.999118,,Payment received on 14 October 2026 - £640.00,Esther McVey,overall
-11436,e116ebf208b61ae7b80bdf543fd09f5b,new,2026-11-10T14:22:49.999118,,"Payment received on 30 October 2026 - £2,165.60",Dr Andrew Murrison,overall
-11437,a40a43fe73447503a79258b85aa0b9f8,new,2026-11-10T14:22:49.999118,,Payment received on 29 October 2026 - £258.46,Jesse Norman,overall
-11438,235794b06331e3764d37704f0241218a,new,2026-11-10T14:22:49.999118,,Payment received on 08 October 2026 - £50.75,Nigel Farage,overall
-11439,7144db4d81e33a1a306bb3d43937981a,new,2026-11-10T14:22:49.999118,,Payment received on 05 November 2026 - £570.00,Carolyn Harris,overall
-11440,8b573c00a96ae9849d3238ebf60f0f9d,new,2026-11-10T14:22:49.999118,,"Payment received on 19 October 2026 - £10,000.00",Sir Oliver Dowden,overall
-11441,424eb1a8bee9ba27671dfbf45d5ec0fc,new,2026-11-10T14:22:49.999118,,"Payment received on 15 October 2026 - £1,000.00",Barry Gardiner,overall
-11442,f76d1add5ff1420736ec3192bf934c9b,new,2026-11-10T14:22:49.999118,,"Payment received on 30 October 2026 - £4,000.00",Steve Barclay,overall
-11443,932e4738b90f43c02671c510a08cf5eb,new,2026-11-10T14:22:49.999118,,"Payment received on 28 October 2026 - £1,000.00",Barry Gardiner,overall
-11444,f779293b7557b2eeaf9a6af2ceffc90f,new,2026-11-10T14:22:49.999118,,"Payment received on 12 October 2026 - £5,950.00",Sir James Cleverly,overall
-11445,b50483d2df65f6f72783afde54acf74a,new,2026-11-10T14:22:49.999118,,Payment received on 31 October 2026 - £225.91,Chris Coghlan,overall
-11446,de87664db4b5afbf995de2d4f36f52e2,new,2026-11-10T14:22:49.999118,,"Compass - Together for a Good Society Ltd - £1,312.88",Clive Lewis,overall
-11447,4de9800852217d6a204c0a2e6ddded19,new,2026-11-10T14:22:49.999118,,Payment received on 14 October 2026 - £120.00,Sir Iain Duncan Smith,overall
-11448,c9389922c7ae1d63b22f78e77c64524a,new,2026-11-10T14:22:49.999118,,"Bay Care Domiciliary Care Ltd - £5,000.00",Steve Darling,overall
-11449,d6083abc8f5f61dee6e46b037fa4112e,new,2026-11-10T14:22:49.999118,,"The Leadsom Foundation Limited (working name: 1001 Critical Days Foundation) - £3,729.00",Sir Desmond Swayne,overall
-11450,4151d11412e06c2387b156337ba92f44,new,2026-11-10T14:22:49.999118,,Airbus Helicopters UK Limited - £550.00,Calum Miller,overall
-11451,b2b17674b6355c923096a0b7b00a6e23,new,2026-11-10T14:22:49.999118,,"KMJ Entertainment Group - £4,000.00",Mrs Sharon Hodgson,overall
-11452,ca2bf9b7f3c1e8b9a9f816d4126afbca,new,2026-11-10T14:22:49.999118,,"RCL Partners Ltd - £7,000.00",Saqib Bhatti,overall
-11453,3ec60864d0c2a72c258b58d2b21851cf,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Dr Beccy Cooper,overall
-11454,b5cae7c0cec220c39e9139449fa23a64,new,2026-11-10T14:22:49.999118,,"August Ltd - £7,775.00",Catherine Fookes,overall
-11455,c59f8153094d982b132d164a3a7d24c3,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Dr Danny Chambers,overall
-11456,3a3abb75216e2e468068b29ae2755961,new,2026-11-10T14:22:49.999118,,"Communication Workers Union - £2,700.00",Lee Barron,overall
-11457,170bd647ae175ec9f502b5f049483ca4,new,2026-11-10T14:22:49.999118,,Gateshead College - £375.00,Mrs Sharon Hodgson,overall
-11458,c6bf8071e1d9f91db274dc939bd6e46c,new,2026-11-10T14:22:49.999118,,"Payment received on 26 October 2026 - £1,000.00",Graham Stuart,overall
-11459,17187f946c2f699374c4cca2ff3587be,new,2026-11-10T14:22:49.999118,,Sponsorship for a Pre Diwali Reception on 30 October 2026 that was below the threshold for registration under Category 2,Baggy Shanker,overall
-11460,c78acaaaa58d6e4047fc68d0bbd279e9,new,2026-11-10T14:22:49.999118,,"My husband, Marc Francis, works for Habinteg, a Housing Association which builds and campaigns for more accessible housing.",Rachel Blake,overall
-11461,c0bd669209c8ad0c1cd6bf7f017aae24,new,2026-11-10T14:22:49.999118,,"Reset Tech UK - £48,576.00",Jess Asato,overall
-11462,f9115bf9e5b6d956a0c6d1bae4689367,new,2026-11-10T14:22:49.999118,,"Thomas Davy - £3,000.00",Steve Darling,overall
-11463,c95fca467b34aea4eb396ccc524d30f0,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Mr Tanmanjeet Singh Dhesi,overall
-11464,e9dbfb17e96227d1805f65f1055f83cb,new,2026-11-10T14:22:49.999118,,International visit to Indonesia between 04 October 2026 and 11 October 2026,Graham Stuart,overall
-11465,28a848cb56b0f2c94474f5e69b55c4db,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Oliver Ryan,overall
-11466,3f9658da52acb52fcc8c05757b6d205e,new,2026-11-10T14:22:49.999118,,Trustee of family lifestyle trust,Jessica Toale,overall
-11467,9e147b55927ab6e7d0d63c399cd2a202,new,2026-11-10T14:22:49.999118,,Speaking engagement - Word Up North,Sir Jeremy Hunt,overall
-11468,dca3fa0931b44fa56070210098031630,new,2026-11-10T14:22:49.999118,,Payment received on 26 October 2026 - £350.00,Sir Jeremy Hunt,overall
-11469,7238289826583c5082b2b14d6ef40cb0,new,2026-11-10T14:22:49.999118,,Speaking engagement - Korea Advanced Institute of Science and Technology,Kim Leadbeater,overall
-11470,20fb96c96856e7967d35a387298d7f07,new,2026-11-10T14:22:49.999118,,"Payment received on 24 September 2026 - £1,087.17",Kim Leadbeater,overall
-11471,3ac5dcdf0a780f03a5df638f03e1caf8,new,2026-11-10T14:22:49.999118,,"Prosperity Institute - £6,990.85",Suella Braverman,overall
-11472,7fa50c957b91ee5701ce32a9d36caca5,new,2026-11-10T14:22:49.999118,,"GMB - £16,211.16",Dawn Butler,overall
-11473,7d31be035cbfa135c18227abaa67d19a,new,2026-11-10T14:22:49.999118,,Portsmouth Community Football Club - £450.00,Amanda Martin,overall
-11474,665e5aa161e65f189e10b111cf8f4cec,new,2026-11-10T14:22:49.999118,,Speaking Engagement - Hg Capital LLP,Rishi Sunak,overall
-11475,d53b2ec346edb288e88ec7a079dc197a,new,2026-11-10T14:22:49.999118,,"Payment received on 13 October 2026 - £113,104.76",Rishi Sunak,overall
-11476,46bb1c13f992bf217b16a73ba903926c,new,2026-11-10T14:22:49.999118,,David James Wealth - £950.00,Sir Oliver Dowden,overall
-11477,32884612b28eecca6ef49a5d1be66965,new,2026-11-10T14:22:49.999118,,International visit to Bangladesh between 01 October 2026 and 07 October 2026,Dr Rupa Huq,overall
-11478,71db50a6cfaffdb466eb3508e0208db3,new,2026-11-10T14:22:49.999118,,"Member of the International Advisory Board - Fortius Global, Inc.",Tom Tugendhat,overall
-11479,e5fa0047216ca67a53a9fd8e47646e61,new,2026-11-10T14:22:49.999118,,"Agreement starting 02 October 2026 - £4,530.00",Tom Tugendhat,overall
-11480,b4463823434f8b36f1101254ec80d32b,new,2026-11-10T14:22:49.999118,,International visit to Mexico between 12 October 2026 and 16 October 2026,Jeremy Corbyn,overall
-11481,2f0faa7f2f2889cba67c1b00860de59b,new,2026-11-10T14:22:49.999118,,"Exongeneity Limited - £5,000.00",Calum Miller,overall
-11482,d393c02743d71f86ba5242ce7630af39,new,2026-11-10T14:22:49.999118,,"Filming a reality factual programme - 72 Films, a Freemantle Company",Suella Braverman,overall
-11483,d2d2624dfbde743f4c8d05fe3b5610c3,new,2026-11-10T14:22:49.999118,,"Payment received on 14 October 2026 - £100,000.00",Suella Braverman,overall
-11484,4c8ec75a07b6d11861dcc83ffbf757fe,new,2026-11-10T14:22:49.999118,,International visit to India between 03 October 2026 and 06 October 2026,Mr David Lammy,overall
-11485,1d9d9a5c1b0e2b3a69952368b094333b,new,2026-11-10T14:22:49.999118,,"Jonathan Stone - £5,000.00",Mr David Lammy,overall
-11486,d2edf6e57647996a850ae7717a7227be,new,2026-11-10T14:22:49.999118,,Adviser - Latour Capital,Tom Tugendhat,overall
-11487,1bcac8fbcaf2e9a3aadec855a765ad73,new,2026-11-10T14:22:49.999118,,"Agreement starting 18 October 2026 - £25,110.60",Tom Tugendhat,overall
-11488,9c3e816c301ec42ec1bdc040917db3fc,new,2026-11-10T14:22:49.999118,,Rachel Mallows - £420.00,Mike Reader,overall
-11489,571a9c1bc572d8eef8ff61b039695251,new,2026-11-10T14:22:49.999118,,International visit to Bangladesh between 02 October 2026 and 08 October 2026,David Mundell,overall
-11490,02b50eb7414e7870808b7b1bfe12ab18,new,2026-11-10T14:22:49.999118,,Member of Ryde Neighbourhood Board. Ex-officio unpaid role.,Joe Robertson,overall
-11491,c8baa64aaa8725abf2fd957ba70150b6,new,2026-11-10T14:22:49.999118,,Member of the Sandown Town of Culture Board. This is an unpaid role.,Joe Robertson,overall
-11492,2b3b34c4c77f224d47db9b3e028a884a,new,2026-11-10T14:22:49.999118,,BPI Public Affairs - £900.00,Liz Twist,overall
-11493,128dc57d828af56116cb4b937c96293e,new,2026-11-10T14:22:49.999118,,Trustee for the Human Trafficking Foundation charity,Chris Murray,overall
-11494,54a466b8b0a4f9dafbbdc4935554ecdd,new,2026-11-10T14:22:49.999118,,UB HEALTHCARE LTD - £100.00,Dr Neil Shastri-Hurst,overall
-11495,1cc55bf85950e7e457d66fb897b3e15a,new,2026-11-10T14:22:49.999118,,The Co-operative Group - £500.00,Jim McMahon,overall
-11496,0833face3813073062782fe3541d738d,new,2026-11-10T14:22:49.999118,,Conservative Friends of Israel Ltd (CFI Ltd) - £863.00,Greg Smith,overall
-11497,befb96f2e18e52f43e0a50c3e640875e,new,2026-11-10T14:22:49.999118,,"Chris Wood - £5,000.00",Alan Mak,overall
-11498,b636d586bf85c3a77c10c0accae8fa1e,new,2026-11-10T14:22:49.999118,,"Samuel Kennedy - £5,000.00",Chris Coghlan,overall
-11499,e9f847c7e73f31c512ca00b4f3965939,new,2026-11-10T14:22:49.999118,,"Lesley Bushnell - £10,000.00",Chris Coghlan,overall
-11500,8229fe200e5f5357e986374bf01a68ff,new,2026-11-10T14:22:49.999118,,"Dominic J Brisby - £1,200.00",Jack Rankin,overall
-11501,f8433a6c8c17b6aa491a3dcc705fb68a,new,2026-11-10T14:22:49.999118,,International visit to Cyprus between 09 October 2026 and 12 October 2026,Bambos Charalambous,overall
-11502,9ce49107df62367dfb407c07c7a384f9,new,2026-11-10T14:22:49.999118,,English National Opera - £332.50,Bambos Charalambous,overall
-11503,4b692f3f66db27f90beee25a0cf7fbb7,new,2026-11-10T14:22:49.999118,,"Richard Stay - £25,000.00",Nick Timothy,overall
-11504,0d29d6b9f6beda555ca048bd20e5bec2,new,2026-11-10T14:22:49.999118,,"August Ltd - £9,625.00",Callum Anderson,overall
-11505,e34d083a10e780c22b9777fae9c19e58,new,2026-11-10T14:22:49.999118,,East Wight Patrons Club - £528.42,Joe Robertson,overall
-11506,16157daa11431e025cd8e6389dc5bfca,new,2026-11-10T14:22:49.999118,,International visit to Jordan between 26 September 2026 and 02 October 2026,George Freeman,overall
-11507,30f53103fc029bbdd117b7d35e7e6c8b,new,2026-11-10T14:22:49.999118,,International Convention Centre Wales Ltd - £350.00,Martin Rhodes,overall
-11508,030629622b9e638966d95604b182ac1c,new,2026-11-10T14:22:49.999118,,Speaking engagements - Speaking Office Limited,Darren Jones,overall
-11509,1487eef83b10eb334790ba2ff25046be,new,2026-11-10T14:22:49.999118,,International visit to Germany between 22 October 2026 and 24 October 2026,Mr Richard Holden,overall
-11510,458564ae2387a690e79d5a6b77611593,new,2026-11-10T14:22:49.999118,,International visit to Qatar between 17 October 2026 and 23 October 2026,Mark Pritchard,overall
-11511,c98cc3f67d662de61f93a19aef8df25c,new,2026-11-10T14:22:49.999118,,"Dow Investments PLC - £10,000.00",Sir James Cleverly,overall
-11512,53832f8c61885dd99c3a650f6236d90f,new,2026-11-10T14:22:49.999118,,"IPGL Limited - £5,000.00",Sir James Cleverly,overall
-11513,c43890a51b8e163c51196642559f06ce,new,2026-11-10T14:22:49.999118,,International visit to Indonesia between 04 October 2026 and 09 October 2026,Rushanara Ali,overall
-11514,f5d7763accc600dde644f31544c694da,new,2026-11-10T14:22:49.999118,,"Edward Strachen - £20,000.00",Sir Ashley Fox,overall
-11515,89720ba13efafe42e47a1fbc59f73591,new,2026-11-10T14:22:49.999118,,"Monica Singh - £10,000.00",Kanishka Narayan,overall
-11516,3711f3d98f36cf6bfd975b1dade4c7a4,new,2026-11-10T14:22:49.999118,,One-off Book sales - RFOI Ltd,Suella Braverman,overall
-11517,5b9de6bb104fb0221e47c7536b064242,new,2026-11-10T14:22:49.999118,,Payment received on 09 October 2026 - £800.00,Suella Braverman,overall
-11518,cd3a1cd5ea82fb00457701cdf49c99a3,new,2026-11-10T14:22:49.999118,,"August Ltd - £9,625.00",Luke Murphy,overall
-11519,f7174414a00e45827ef919d3258e283a,new,2026-11-10T14:22:49.999118,,"August Ltd. - £9,625.00",Darren Paffey,overall
-11520,da8eb6c4793dc39cc378de1858541014,new,2026-11-10T14:22:49.999118,,"Knox Digital Limited - £2,022.00",Sir James Cleverly,overall
-11521,8f941e424a12ee81991bf65c6038bcd8,new,2026-11-10T14:22:49.999118,,Governor of Parliament Hill School,Sagal Abdi-Wali,overall
-11522,29090db3324ff7dc2413b4eaa52be5ce,new,2026-11-10T14:22:49.999118,,Leader of Camden Council - Camden Council,Sagal Abdi-Wali,overall
-11523,6856269ef34e40315fb05fa9386aed17,new,2026-11-10T14:22:49.999118,,"Payment received on 14 October 2026 - £4,983.81",Sagal Abdi-Wali,overall
-11524,da0b37def65f8fe0ab9e155719ea7ba6,new,2026-11-10T14:22:49.999118,,"Knox Digital Limited - £7,400.00",Sir James Cleverly,overall
-11525,aa08cfa134d15eb19b54d00553020162,new,2026-11-10T14:22:49.999118,,"Knox Digital Limited - £1,900.00",Sir James Cleverly,overall
-11526,35a6308c6a245111c7b3fcc48a3cd5c6,new,2026-11-10T14:22:49.999118,,"Knox Digital Limited - £5,385.00",Sir James Cleverly,overall
-11527,fe997dc48508412daf55a0ec8f92bf10,new,2026-11-10T14:22:49.999118,,International visit to Zambia between 04 October 2026 and 10 October 2026,Michael Payne,overall
-11528,9f04e2624c771c97cc79022d05cc0769,new,2026-11-10T14:22:49.999118,,Unpaid Member of Camden Council. (The allowances have been waived.),Sagal Abdi-Wali,overall
-11529,f83864c3483836c1492e5ad912f87ba8,new,2026-11-10T14:22:49.999118,,"Oliver Sloboda - £25,000.00",James Cartlidge,overall
-11530,cb7e41cc4d76e7354b0799392a66b5ce,new,2026-11-10T14:22:49.999118,,"The Coalition for Global Prosperity (CGP) - £2,700.00",Wendy Morton,overall
-11531,185eb4ff03bbac9d17ae51a2c941b859,new,2026-11-10T14:22:49.999118,,"Ashraf Nehru - £2,000.00",Steff Aquarone,overall
-11532,bdf475ab33082a48ecd191d8896db5ed,new,2026-11-10T14:22:49.999118,,Ascot Racecourse Limited - £350.00,Rebecca Paul,overall
-11533,3c847dfb8c4b331280399dddda412655,new,2026-11-10T14:22:49.999118,,President of the Association of Liberal Democrat Councillors and Campaigners. This is an unpaid role.,Zöe Franklin,overall
-11534,886d0df3d6cf580819b083d158e47528,new,2026-11-10T14:22:49.999118,,International visit to France between 18 October 2026 and 20 October 2026,Clive Lewis,overall
-11535,706cd1ec7bd61010cbd312294f928da4,new,2026-11-10T14:22:49.999118,,Rachel Parker - £550.00,Rachel Reeves,overall
-11536,87e407ba1c4a9fbb97f8f7b9fe3b01ef,new,2026-11-10T14:22:49.999118,,International visit to India between 06 October 2026 and 09 October 2026,Tom Tugendhat,overall
-11537,8941d44c19baf7f936210b211f36bb90,new,2026-11-10T14:22:49.999118,,Ascot Racecourse Limited - £350.00,Bob Blackman,overall
-11538,56a4a63038cf3e56092e7faf59289ff3,new,2026-11-10T14:22:49.999118,,Simon A Richardson - £160.00,Robert Jenrick,overall
-11539,defb191e3b5be5808925e71319d3427d,new,2026-11-10T14:22:49.999118,,International visit to Iceland between 08 October 2026 and 10 October 2026,George Freeman,overall
-11540,ddcf8190ca3041a6d6139758e8bae485,new,2026-11-10T14:22:49.999118,,"Julian Dunkerton - £2,820.00",Max Wilkinson,overall
-11541,73e1acc9fd09cb7f4aec975f28aec170,new,2026-11-10T14:22:49.999118,,"Daniel Luhde-Thompson and Cressida Pollock - £50,000.00",Sagal Abdi-Wali,overall
-11542,1b36d90ccc4b3349c17af4e132766693,new,2026-11-10T14:22:49.999118,,"Giles Wright - £2,000.00",Sagal Abdi-Wali,overall
-11543,f3de74fad97beaf6a594e8ae09cb71ef,new,2026-11-10T14:22:49.999118,,"Robert Latham - £5,000.00",Sagal Abdi-Wali,overall
-11544,ab4d0a80266db796c576442e440cdc2f,new,2026-11-10T14:22:49.999118,,"UNISON - £7,395.00",Sagal Abdi-Wali,overall
-11545,66841ab5d6d616663c367af4a865b2b1,new,2026-11-10T14:22:49.999118,,"Green Britain Group Ltd - £50,000.00",Sagal Abdi-Wali,overall
-11546,65c64322a0d5bb847e4ad8cd0913d5b0,new,2026-11-10T14:22:49.999118,,"Andrew Brinded - £5,000.00",Stephen Morgan,overall
-11547,7d7d10fce52af64535d930c28a50c0ae,new,2026-11-10T14:22:49.999118,,"Tom Kilroy - £1,000.00",Freddie van Mierlo,overall
-11548,1758dd15326137a80256653bd97628ab,new,2026-11-10T14:22:49.999118,,"Francesca Perrin - £30,000.00",Naz Shah,overall
-11549,ec5dcc5fd79612118d2bc92a5be47a95,new,2026-11-10T14:22:49.999118,,International visit to Armenia between 12 October 2026 and 23 October 2026,Barry Gardiner,overall
-11550,5e06362422d50124e57f6cd3faa611af,new,2026-11-10T14:22:49.999118,,Rugby Football Union - £760.80,Catherine West,overall
-11551,fd8ec78386c9229d59191d8602557024,new,2026-11-10T14:22:49.999118,,"Andrew Brinded - £5,000.00",Amanda Martin,overall
-11552,d4b4426be56fb1b996bd45af52d6a7a3,new,2026-11-10T14:22:49.999118,,Brick Development Association - £365.00,Amanda Martin,overall
-11084,05c4a6f9fd1ec0c3d7a3e570c640e71c,new,2026-10-28T12:09:25.513196,,Payment received on 22 October 2026 - £336.37,Clive Lewis,ad_hoc_payments
-11085,d788d3cc8138d7ede6e47f2e01980df1,new,2026-10-28T12:09:25.513196,,"Payment received on 01 October 2026 - £60,000.00",Sir Geoffrey Cox,ad_hoc_payments
-11086,7ec79b79b4c0525328d83852a913fed3,new,2026-10-28T12:09:25.513196,,"Payment received on 01 October 2026 - £34,500.00",Sir Geoffrey Cox,ad_hoc_payments
-11087,2f3a0c95b8f35704a647e2ec5a927f0e,new,2026-10-28T12:09:25.513196,,"Payment received on 01 October 2026 - £11,050.00",Sir Geoffrey Cox,ad_hoc_payments
-11088,c7725741c01481239c82cd414490e0bf,new,2026-10-28T12:09:25.513196,,"Payment received on 16 October 2026 - £12,500.00",Sir Oliver Dowden,ad_hoc_payments
-11089,4594d56f78e74744c7ea5e13faadd24f,new,2026-10-28T12:09:25.513196,,"Payment received on 16 October 2026 - £1,640.00",Jess Phillips,ad_hoc_payments
-11090,6244595815603989d8b5313d0a2ebe13,new,2026-10-28T12:09:25.513196,,Payment received on 22 October 2026 - £598.20,Tom Tugendhat,ad_hoc_payments
-11091,94dcb810522475860e4aa9c6a2c36ef8,new,2026-10-28T12:09:25.513196,,Payment received on 19 June 2026 - £300.00,Ben Obese-Jecty,ad_hoc_payments
-11092,e12b97f968d3fe79b957e31a17d5ae54,new,2026-10-28T12:09:25.513196,,Payment expected for services on 09 September 2026 - £300.00,Ben Obese-Jecty,ad_hoc_payments
-11093,9a1f4575977b87496aab28a3a316e6a3,new,2026-10-28T12:09:25.513196,,"Payment received on 12 October 2026 - £4,000.00",Sir Oliver Dowden,ad_hoc_payments
-11094,66d7720a2ad1f970251de0b2e44bf13d,new,2026-10-28T12:09:25.513196,,Payment received on 14 October 2026 - £850.00,Dr Roz Savage,ad_hoc_payments
-11095,05e008acc13788012186ae9f84a49d4c,new,2026-10-28T12:09:25.513196,,"Payment received on 01 October 2026 - £7,575.00",Jesse Norman,ad_hoc_payments
-11096,60226bdc1fe91a8adcd114ddf8b7eeed,new,2026-10-28T12:09:25.513196,,Payment received on 03 June 2026 - £250.00,Ben Obese-Jecty,ad_hoc_payments
-11097,9741ebadcde970d7259a722b97fc9678,new,2026-10-28T12:09:25.513196,,Payment expected for services on 29 September 2026 - £250.00,Ben Obese-Jecty,ad_hoc_payments
-11098,c3037ef2b2eaf7745dec87d007c80006,new,2026-10-28T12:09:25.513196,,"Payment received on 01 October 2026 - £24,041.76",Sir Geoffrey Clifton-Brown,ad_hoc_payments
-11099,83a9714c6539897ed8e03e23e49dcf8b,new,2026-10-28T12:09:25.513196,,"Payment expected for services on 14 October 2026 - £10,000.00",Sir Jeremy Hunt,ad_hoc_payments
-11100,cc5abf0c7a5fad9f2fc08e8ddf3a2ad4,new,2026-10-28T12:09:25.513196,,"Payment received on 15 September 2026 - £2,500.00",Sir Jeremy Hunt,ad_hoc_payments
-11101,5795947a0a5314321829ed110b6fa1f6,new,2026-10-28T12:09:25.513196,,"Payment received on 08 October 2026 - £16,000.00",Sir Jeremy Hunt,ad_hoc_payments
-11102,27f02efdd3eac5cb2e3ad86f96a10b59,new,2026-10-28T12:09:25.513196,,Payment expected for services on 14 October 2026 - £150.00,Dame Karen Bradley,ad_hoc_payments
-11103,296e4c08fb18cfaf2f7f7a24be5a35fe,new,2026-10-28T12:09:25.513196,,Payment received on 07 October 2026 - £231.19,Yvette Cooper,ad_hoc_payments
-11104,464366d80f20f32001697e6147de2dc1,new,2026-10-28T12:09:25.513196,,"Agreement - £14,000.00",Sir Geoffrey Clifton-Brown,ongoing_employment
-11105,457f53c8be9f95aa2fcc274ba9060a14,new,2026-10-28T12:09:25.513196,,"Zarah Sultana Campaigns Ltd - £3,565.80",Zarah Sultana,donations
-11106,77ed8d859efb7e732d16641d69a082bf,new,2026-10-28T12:09:25.513196,,"Coforge UK Limited - £1,950.00",Shaun Davies,donations
-11107,29a9dc3ad0352c15ede265b1cafb32f1,new,2026-10-28T12:09:25.513196,,"University of Plymouth - £1,840.00",Luke Pollard,donations
-11108,44d218b348360143b27b0875b5544459,new,2026-10-28T12:09:25.513196,,"August Ltd. - £9,625.00",Gordon McKee,donations
-11109,c68a4df93a8b1b15a83878f617093993,new,2026-10-28T12:09:25.513196,,"Fran Perrin - £10,000.00",Wes Streeting,donations
-11110,5ae604ca8d85a4cebd43e25887d14c88,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Emma Foody,donations
-11111,4db20b6ff2ed12548b9bab8d120f5302,new,2026-10-28T12:09:25.513196,,"William Salomon - £5,000.00",Sir Andrew Mitchell,donations
-11112,c762598ece502844c22866cdf5e964b1,new,2026-10-28T12:09:25.513196,,"Richard McKerrow - £15,000.00",Jim Dickson,donations
-11113,e14f1cc76beb288a4be09993b8281d0f,new,2026-10-28T12:09:25.513196,,"The Coalition for Global Prosperity (CGP) - £3,300.00",Alice Macdonald,donations
-11114,4989ce1b73851d9e615872a5f8e1221e,new,2026-10-28T12:09:25.513196,,"The Coalition for Global Prosperity (CGP) - £15,300.00",Monica Harding,donations
-11115,c4acb21391d6ac6b17e96360bec31fa7,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Dan Aldridge,donations
-11116,9f27d155e95259709c92739d69194d17,new,2026-10-28T12:09:25.513196,,"August Ltd - £7,775.00",Jess Asato,donations
-11117,ed0009474520f7fac5b3741d0310893a,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",John Slinger,donations
-11118,5560a27d71d2f7646471b8547faab09b,new,2026-10-28T12:09:25.513196,,"Charles McDowell - £2,000.00",Victoria Atkins,donations
-11119,8221b145d741c51907b321c95de6791a,new,2026-10-28T12:09:25.513196,,"Mark Wilson - £2,000.00",Mr Joshua Reynolds,donations
-11120,64ca9d52230fb4386e18244757ef7b4e,new,2026-10-28T12:09:25.513196,,"Geoff Hill - £2,000.00",Mr Joshua Reynolds,donations
-11121,a167e7d3e67dd4b1bd7deff0c840f157,new,2026-10-28T12:09:25.513196,,"Matthew Ferrey - £2,000.00",Ms Nusrat Ghani,donations
-11122,dd61c0ffaaddafa0737a864491412201,new,2026-10-28T12:09:25.513196,,"Scottish Unionist Association Trust - £7,000.00",John Cooper,donations
-11123,8807fc7ad3ddeb220d4d49a80763ef99,new,2026-10-28T12:09:25.513196,,"August Ltd - £7,775.00",Adam Thompson,donations
-11124,45978bc49307660b5b56bfbf6c45153b,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Laura Kyrke-Smith,donations
-11125,f4277c67f921d5e9eac2d9098fc28c10,new,2026-10-28T12:09:25.513196,,"National Farmers' Union - £2,503.34",James Naish,donations
-11126,58451ae14917162b2295571cd293bfdc,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Jessica Morden,donations
-11127,b530df4d451e4baa0efd47cbd8121c4e,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Naushabah Khan,donations
-11128,d5595900991b7356275092696b8d6231,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Rachel Blake,donations
-11129,084b52b1bf5ee9154bb3600ba54534ae,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Fleur Anderson,donations
-11130,8035f63903d84bacf76a09e83c8f0714,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Andrew Lewin,donations
-11131,1d0e3769497a1ff4177e04be4790e6f5,new,2026-10-28T12:09:25.513196,,"Michael Taylor - £25,000.00",Adrian Ramsay,donations
-11132,573c765b539f5fb6ff88558d0a5437b8,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Dawn Butler,donations
-11133,fb3b7aea22cf346f367419e7f9a1573e,new,2026-10-28T12:09:25.513196,,"Rail, Maritime and Transport Union - £26,314.00",John McDonnell,donations
-11134,e7cb7810a559ebf925b1c793e8550c7d,new,2026-10-28T12:09:25.513196,,"Public and Commercial Services Union (PCS) - £37,882.00",John McDonnell,donations
-11135,531833bd31c1694af65cfc563fe1393b,new,2026-10-28T12:09:25.513196,,"Stephen Gosling - £2,000.00",Lisa Smart,donations
-11136,2df24c4eccd9cab86afa62a74488cbd6,new,2026-10-28T12:09:25.513196,,"Chris Fox - £2,000.00",Lisa Smart,donations
-11137,5f3705e55eb7ba54ef842e70c4539fd4,new,2026-10-28T12:09:25.513196,,"RABI (Royal Agricultural Benevolent Institution) - £6,500.00",Terry Jermy,donations
-11138,f7bd44f089f65c3bc9185c3620352d55,new,2026-10-28T12:09:25.513196,,"August Ltd - £9,625.00",Dr Jeevun Sandher,donations
