@@ -1,0 +1,808 @@
+member,party,num_interests,active_interests
+Lord Fink,Conservative,185,180
+Lord O'Neill of Gatley,Crossbench,89,83
+Lord Sassoon,Conservative,77,76
+Lord Massey of Hampstead,Conservative,66,65
+Lord Sugar,Crossbench,69,63
+Lord Hintze,Conservative,63,63
+Lord Carter of Coles,Labour,74,61
+Lord Timpson,Labour,58,58
+Lord Moynihan of Chelsea,Conservative,56,53
+Lord Petitgas,Conservative,51,51
+Lord Mance,Crossbench,55,51
+Lord Choudrey,Conservative,38,38
+Lord Browne of Madingley,Crossbench,39,38
+Lord Mendelsohn,Labour,39,37
+Lord Spencer of Alresford,Conservative,37,36
+Lord Nash,Conservative,40,36
+Lord Roberts of Belgravia,Conservative,34,34
+Lord Leigh of Hurley,Conservative,33,33
+Baroness Deech,Crossbench,34,33
+Lord Gadhia,Non-affiliated,32,32
+Lord Roborough,Conservative,31,31
+Lord Holmes of Richmond,Conservative,36,31
+Lord Hammond of Runnymede,Conservative,33,31
+Lord Cameron of Chipping Norton,Conservative,30,30
+Baroness Noakes,Conservative,30,30
+Baroness Manningham-Buller,Crossbench,30,30
+Lord Wolfson of Aspley Guise,Conservative,35,29
+Lord Darzi of Denham,Non-affiliated,29,29
+Lord Lupton,Non-affiliated,42,28
+Baroness Hazarika,Labour,28,28
+Lord Londesborough,Crossbench,27,27
+Lord Lee of Trafford,Liberal Democrat,33,27
+Lord Johnson of Lainston,Conservative,32,27
+Lord Goldsmith,Labour,28,27
+Lord Gove,Conservative,27,26
+Lord Haughey,Labour,28,25
+Lord Farmer,Conservative,26,24
+Lord Prior of Brampton,Conservative,26,23
+Lord Marland,Conservative,24,23
+Lord Finkelstein,Conservative,23,23
+Baroness Grey-Thompson,Crossbench,25,23
+Lord Darroch of Kew,Crossbench,23,22
+Lord Allen of Kensington,Labour,23,22
+Lord Sterling of Plaistow,Conservative,21,21
+Lord Stevens of Kirkwhelpington,Crossbench,20,20
+Lord Willetts,Conservative,22,19
+Lord Howard of Lympne,Conservative,20,19
+Lord Grabiner,Crossbench,39,19
+Lord Agnew of Oulton,Conservative,20,19
+Lord Vaizey of Didcot,Conservative,24,18
+Lord Bilimoria,Crossbench,18,18
+Baroness Morrissey,Conservative,19,18
+Lord Magan of Castletown,Non-affiliated,17,17
+Lord Hollick,Labour,17,17
+Baroness Brady,Conservative,19,17
+Lord Sarfraz,Conservative,16,16
+Lord Parker of Minsmere,Crossbench,16,16
+Lord Pannick,Crossbench,16,16
+Lord Morse,Crossbench,17,16
+Lord Mendoza,Conservative,17,16
+Baroness Valentine,Crossbench,16,16
+Baroness Sarpong,Labour,16,16
+Baroness Moyo,Non-affiliated,16,16
+Baroness Debbonaire,Labour,16,16
+Lord Walker of Broxton,Labour,15,15
+Lord Camoys,Conservative,15,15
+Lord Blunkett,Labour,17,15
+Lord Austin of Dudley,Non-affiliated,15,15
+Lord Young of Acton,Conservative,14,14
+Lord Reay,Conservative,15,14
+Lord Ranger of Northwood,Conservative,17,14
+Lord Mott,Conservative,15,14
+Lord Markham,Conservative,15,14
+Lord Grade of Yarmouth,Conservative,17,14
+Lord Deben,Conservative,16,14
+Lord Ahmad of Wimbledon,Conservative,15,14
+Baroness Warsi,Non-affiliated,15,14
+Baroness McGregor-Smith,Non-affiliated,14,14
+Baroness Batters,Crossbench,14,14
+Lord Strasburger,Liberal Democrat,19,13
+Lord Sedwill,Crossbench,14,13
+Lord McNicol of West Kilbride,Labour,14,13
+Lord McConnell of Glenscorrodale,Labour,13,13
+Lord Marks of Hale,Conservative,13,13
+Lord Fuller,Conservative,17,13
+Baroness Foster of Aghadrumsee,Non-affiliated,14,13
+Viscount Camrose,Conservative,13,12
+The Duke of Wellington,Crossbench,12,12
+Lord Stockwood,Labour,14,12
+Lord Mackinlay of Richborough,Conservative,12,12
+Lord Kirkham,Conservative,13,12
+Lord Kempsell,Conservative,14,12
+Lord Howard of Rising,Conservative,14,12
+Lord Houghton of Richmond,Crossbench,13,12
+Lord Goldsmith of Richmond Park,Conservative,12,12
+Baroness Greenfield,Crossbench,12,12
+Baroness Altmann,Non-affiliated,13,12
+Lord Winston,Labour,11,11
+Lord Wei,Conservative,14,11
+Lord Udny-Lister,Conservative,12,11
+Lord Strathclyde,Conservative,11,11
+Lord Sherbourne of Didsbury,Conservative,11,11
+Lord Ross of Nevill Holt,Conservative,11,11
+Lord Rogan,Ulster Unionist Party,11,11
+Lord Razzall,Liberal Democrat,12,11
+Lord Peach,Crossbench,13,11
+Lord O'Shaughnessy,Conservative,11,11
+Lord Macpherson of Earl's Court,Crossbench,13,11
+Lord Kilclooney,Crossbench,11,11
+Lord Jack of Courance,Conservative,11,11
+Lord Hayward,Conservative,12,11
+Lord Harrington of Watford,Non-affiliated,16,11
+Lord Evans of Weardale,Crossbench,12,11
+Lord Dannatt,Crossbench,11,11
+Lord Brady of Altrincham,Conservative,11,11
+Lord Boateng,Labour,12,11
+Baroness Kidron,Crossbench,11,11
+Lord Wasserman,Non-affiliated,10,10
+Lord Smith of Kelvin,Crossbench,11,10
+Lord Porter of Spalding,Conservative,13,10
+Lord Moynihan,Conservative,11,10
+Lord Cruddas,Conservative,10,10
+Lord Cameron of Dillington,Crossbench,10,10
+Lord Alli,Labour,11,10
+Lord Adebowale,Crossbench,10,10
+Baroness McIntosh of Pickering,Conservative,10,10
+Baroness Harman,Labour,13,10
+Lord Verjee,Liberal Democrat,10,9
+Lord Turner of Ecchinswell,Crossbench,9,9
+Lord Taylor of Warwick,Non-affiliated,10,9
+Lord Swire,Conservative,11,9
+Lord Soames of Fletching,Conservative,9,9
+Lord Rose of Monewden,Conservative,10,9
+Lord Powell of Bayswater,Crossbench,11,9
+Lord Polak,Conservative,9,9
+Lord Mair,Crossbench,9,9
+Lord Livingston of Parkhead,Crossbench,9,9
+Lord Lebedev,Crossbench,11,9
+Lord Johnson of Marylebone,Conservative,11,9
+Lord Hill of Oareford,Conservative,10,9
+Lord Hain,Labour,9,9
+Lord Drayson,Labour,9,9
+Lord Douglas-Miller,Conservative,9,9
+Lord Cromwell,Crossbench,9,9
+Lord Brownlow of Shurlock Row,Conservative,12,9
+Lord Bird,Crossbench,9,9
+Lord Bellingham,Conservative,9,9
+Baroness May of Maidenhead,Conservative,9,9
+Baroness Hodgson of Abinger,Conservative,9,9
+Baroness Fairhead,Crossbench,9,9
+Baroness Cavendish of Little Venice,Crossbench,10,9
+Baroness Blackwood of North Oxford,Conservative,9,9
+Lord Wharton of Yarm,Conservative,10,8
+Lord Sharpe of Epsom,Conservative,8,8
+Lord Sanders of Hallingdal,Conservative,8,8
+Lord Richards of Herstmonceux,Crossbench,8,8
+Lord Ponsonby of Shulbrede,Non-affiliated,9,8
+Lord Mann,Labour,8,8
+Lord Mackenzie of Framwellgate,Non-affiliated,8,8
+Lord King of Lothbury,Crossbench,8,8
+Lord Kestenbaum,Labour,8,8
+Lord John of Southwark,Labour,9,8
+Lord James of Blackheath,Conservative,8,8
+Lord Hannan of Kingsclere,Non-affiliated,10,8
+Lord Clarke of Nottingham,Conservative,9,8
+Lord Blackwater,Conservative,8,8
+Baroness Rock,Conservative,8,8
+Baroness Lane-Fox of Soho,Crossbench,10,8
+Baroness Gustafsson,Labour,8,8
+Baroness Davies of Devonport,Conservative,8,8
+Lord Whitby,Conservative,8,7
+Lord Verdirame,Non-affiliated,7,7
+Lord Tyrie,Non-affiliated,7,7
+Lord Taylor of Goss Moor,Liberal Democrat,7,7
+Lord Sharma,Conservative,8,7
+Lord Rees of Ludlow,Crossbench,8,7
+Lord Price,Conservative,7,7
+Lord Patten,Conservative,8,7
+Lord O'Donnell,Crossbench,7,7
+Lord Moore of Etchingham,Non-affiliated,8,7
+Lord Lingfield,Conservative,7,7
+Lord Levy,Labour,7,7
+Lord Lansley,Conservative,8,7
+Lord Grimstone of Boscobel,Conservative,7,7
+Lord Greenhalgh,Conservative,8,7
+Lord Green of Hurstpierpoint,Crossbench,7,7
+Lord Grantchester,Labour,7,7
+Lord Elliott of Mickle Fell,Conservative,7,7
+Lord Donoughue,Labour,7,7
+Lord Carlile of Berriew,Crossbench,10,7
+Lord Callanan,Conservative,8,7
+Lord Brennan,Non-affiliated,7,7
+Lord Altrincham,Conservative,7,7
+Lord Allan of Hallam,Non-affiliated,8,7
+Baroness Neville-Rolfe,Conservative,7,7
+Baroness Morgan of Cotes,Non-affiliated,8,7
+Baroness Lampard,Non-affiliated,7,7
+Baroness Grainger,Crossbench,7,7
+Baroness Gerada,Crossbench,8,7
+Baroness Evans of Bowes Park,Conservative,8,7
+Baroness Berger,Labour,8,7
+Viscount Chandos,Labour,7,6
+The Earl of Kinnoull,Crossbench,7,6
+Lord Wood of Anfield,Labour,10,6
+Lord West of Spithead,Labour,6,6
+Lord Tugendhat,Conservative,8,6
+Lord Teverson,Liberal Democrat,7,6
+Lord Tarassenko,Crossbench,6,6
+Lord Storey,Liberal Democrat,6,6
+Lord Roe of West Wickham,Labour,6,6
+Lord Robertson of Port Ellen,Labour,6,6
+Lord Reid of Cardowan,Labour,6,6
+Lord Rees of Easton,Labour,7,6
+Lord Petterson,Liberal Democrat,6,6
+Lord Neuberger of Abbotsbury,Crossbench,6,6
+Lord Nagaraju,Labour,7,6
+Lord McTague,Labour,6,6
+Lord Loomba,Crossbench,8,6
+Lord Lisvane,Crossbench,6,6
+Lord Lancaster of Kimbolton,Non-affiliated,6,6
+Lord Kirkhope of Harrogate,Conservative,7,6
+Lord Kakkar,Crossbench,6,6
+Lord Hart of Tenby,Conservative,6,6
+Lord Harlech,Conservative,6,6
+Lord Hamilton of Epsom,Conservative,6,6
+Lord Duncan of Springbank,Conservative,8,6
+Lord Dobbs,Conservative,6,6
+Lord Deighton,Conservative,7,6
+Lord De Mauley,Conservative,6,6
+Lord Burns,Crossbench,6,6
+Lord Brennan of Canton,Labour,6,6
+Lord Biggar,Conservative,6,6
+Lord Benyon,Crossbench,6,6
+Baroness Wolf of Dulwich,Crossbench,6,6
+Baroness Willis of Summertown,Crossbench,6,6
+Baroness Neate,Crossbench,6,6
+Baroness Martin of Brockley,Labour,6,6
+Baroness Keeley,Labour,6,6
+Baroness Hunt of Bethnal Green,Crossbench,7,6
+Baroness Gohir,Crossbench,6,6
+Baroness Davidson of Lundin Links,Conservative,7,6
+Baroness Brown of Cambridge,Crossbench,7,6
+Baroness Bowles of Berkhamsted,Liberal Democrat,7,6
+Baroness Aglionby,Liberal Democrat,6,6
+The Lord Bishop of Norwich,Bishops,5,5
+Lord Young of Old Windsor,Crossbench,5,5
+Lord Woolley of Woodford,Crossbench,5,5
+Lord Woolf,Crossbench,5,5
+Lord Wolfson of Tredegar,Conservative,6,5
+Lord Walney,Crossbench,7,5
+Lord Waldegrave of North Hill,Conservative,5,5
+Lord Vallance of Balham,Labour,6,5
+Lord Stern of Brentford,Crossbench,6,5
+Lord Stace,Labour,5,5
+Lord Smith of Ranmoor,Labour,5,5
+Lord Smith of Hindhead,Conservative,5,5
+Lord Shamash,Labour,5,5
+Lord Scriven,Liberal Democrat,5,5
+Lord Saatchi,Conservative,6,5
+Lord Rook,Labour,6,5
+Lord Ranger,Conservative,5,5
+Lord Macdonald of River Glaven,Crossbench,5,5
+Lord Lamont of Lerwick,Conservative,7,5
+Lord Knight of Weymouth,Labour,6,5
+Lord King of Bridgwater,Conservative,5,5
+Lord Kamall,Conservative,5,5
+Lord Jones of Penybont,Labour,6,5
+Lord Jackson of Peterborough,Conservative,6,5
+Lord Hogan-Howe,Crossbench,8,5
+Lord Goodman of Wycombe,Conservative,5,5
+Lord Goddard of Stockport,Liberal Democrat,7,5
+Lord Frost,Non-affiliated,6,5
+Lord Falconer of Thoroton,Labour,5,5
+Lord Eatwell,Labour,5,5
+Lord Cooper of Windrush,Non-affiliated,6,5
+Lord Burnett of Maldon,Crossbench,5,5
+Lord Bridges of Headley,Conservative,5,5
+Lord Barwell,Non-affiliated,5,5
+Lord Banner,Conservative,7,5
+Lord Addington,Liberal Democrat,5,5
+Earl Howe,Conservative,5,5
+Baroness Young of Hornsey,Crossbench,6,5
+Baroness Wheatcroft,Crossbench,5,5
+Baroness Sugg,Conservative,5,5
+Baroness Smith of Newnham,Liberal Democrat,5,5
+Baroness Sater,Conservative,5,5
+Baroness Owen of Alderley Edge,Conservative,5,5
+Baroness Nargund,Labour,5,5
+Baroness Morgan of Huyton,Labour,7,5
+Baroness Mattinson,Labour,5,5
+Baroness Freeman of Steventon,Crossbench,6,5
+Baroness Fraser of Craigmaddie,Conservative,7,5
+Baroness Chakrabarti,Labour,5,5
+Baroness Casey of Blackstock,Crossbench,5,5
+Baroness Bottomley of Nettlestone,Conservative,5,5
+Baroness Bennett of Manor Castle,Green Party,5,5
+Baroness Ashton of Upholland,Labour,6,5
+Lord Watts,Labour,4,4
+Lord Truscott,Non-affiliated,4,4
+Lord True,Conservative,4,4
+Lord Stevens of Ludgate,Conservative Independent,4,4
+Lord Rosenfield,Non-affiliated,5,4
+Lord Redwood,Conservative,4,4
+Lord Redesdale,Liberal Democrat,6,4
+Lord Raval,Labour,4,4
+Lord Pickles,Conservative,4,4
+Lord Pearson of Rannoch,Non-affiliated,4,4
+Lord Patel of Bradford,Non-affiliated,4,4
+Lord Oates,Liberal Democrat,4,4
+Lord Mawson,Crossbench,6,4
+Lord Maude of Horsham,Conservative,6,4
+Lord Macintosh of Eastwood,Labour,4,4
+Lord Krebs,Crossbench,5,4
+Lord Kerr of Kinlochard,Crossbench,4,4
+Lord Keen of Elie,Conservative,4,4
+Lord Hope of Craighead,Crossbench,5,4
+Lord Hastings of Scarisbrick,Crossbench,4,4
+Lord Gold,Conservative,5,4
+Lord Glasman,Labour,4,4
+Lord German,Liberal Democrat,4,4
+Lord Forbes of Newcastle,Labour,4,4
+Lord Evans of Watford,Non-affiliated,4,4
+Lord Eames,Crossbench,4,4
+Lord Duvall,Labour,4,4
+Lord Dixon of Jericho,Liberal Democrat,4,4
+Lord Cryer,Labour,4,4
+Lord Crisp,Crossbench,4,4
+Lord Birt,Crossbench,4,4
+Lord Berkeley of Knighton,Crossbench,4,4
+Lord Bassam of Brighton,Labour,4,4
+Lord Bailey of Paddington,Conservative,4,4
+Lord Arbuthnot of Edrom,Conservative,4,4
+Earl Russell,Liberal Democrat,4,4
+Baroness Uddin,Non-affiliated,4,4
+Baroness Taylor of Bolton,Labour,4,4
+Baroness Stuart of Edgbaston,Crossbench,4,4
+Baroness Stroud,Conservative,4,4
+Baroness Spielman,Conservative,4,4
+Baroness Smith of Llanfaes,Plaid Cymru,4,4
+Baroness Kennedy of The Shaws,Labour,5,4
+Baroness Fall,Conservative,4,4
+Baroness Drake,Labour,4,4
+Baroness Cash,Conservative,6,4
+Baroness Boycott,Crossbench,4,4
+Baroness Berridge,Conservative,5,4
+Viscount Stansgate,Labour,3,3
+Viscount Goschen,Conservative,3,3
+The Lord Bishop of Chelmsford,Bishops,3,3
+The Earl of Effingham,Conservative,3,3
+Lord Wills,Labour,3,3
+Lord Whitty,Labour,3,3
+Lord Weir of Ballyholme,Democratic Unionist Party,3,3
+Lord Thomas of Cwmgiedd,Crossbench,3,3
+Lord Stephen,Liberal Democrat,3,3
+Lord Singh of Wimbledon,Crossbench,3,3
+Lord Singh of Solihull,Conservative,4,3
+Lord Sewell of Sanderstead,Conservative,6,3
+Lord Robathan,Conservative,3,3
+Lord Risby,Conservative,6,3
+Lord Ricketts,Crossbench,3,3
+Lord Ravensdale,Crossbench,3,3
+Lord Randall of Uxbridge,Conservative,6,3
+Lord Popat,Conservative,3,3
+Lord Phillips of Worth Matravers,Crossbench,3,3
+Lord Parkinson of Whitley Bay,Conservative,3,3
+Lord Moylan,Conservative,3,3
+Lord McCrea of Magherafelt and Cookstown,Democratic Unionist Party,3,3
+Lord McCabe,Labour,3,3
+Lord Marks of Henley-on-Thames,Liberal Democrat,3,3
+Lord Jamieson,Conservative,5,3
+Lord Jabbar,Labour,3,3
+Lord Hoffmann,Crossbench,3,3
+Lord Herbert of South Downs,Conservative,3,3
+Lord Hendy,Labour,3,3
+Lord Harris of Haringey,Labour,3,3
+Lord Hannett of Everton,Labour,3,3
+Lord Griffiths of Fforestfach,Conservative,3,3
+Lord Gilbert of Panteg,Conservative,3,3
+Lord Garnier,Conservative,3,3
+Lord Gardiner of Kimble,Conservative,4,3
+Lord Foster of Bath,Liberal Democrat,3,3
+Lord Faulks,Non-affiliated,4,3
+Lord Evans of Rainow,Conservative,3,3
+Lord Empey,Ulster Unionist Party,3,3
+Lord Clement-Jones,Liberal Democrat,3,3
+Lord Cashman,Non-affiliated,3,3
+Lord Bruce of Bennachie,Liberal Democrat,3,3
+Lord Bradley,Labour,3,3
+Lord Bourne of Aberystwyth,Conservative,3,3
+Lord Booth,Conservative,3,3
+Lord Blackwell,Conservative,3,3
+Lord Bew,Crossbench,3,3
+Lord Barber of Chittlehampton,Labour,3,3
+Lord Balfe,Conservative,3,3
+Lord Anderson of Ipswich,Crossbench,4,3
+Lord Adonis,Labour,4,3
+Baroness Verma,Conservative,5,3
+Baroness Swinburne,Conservative,3,3
+Baroness Stowell of Beeston,Conservative,4,3
+Baroness Shields,Conservative,3,3
+Baroness Sheehan,Liberal Democrat,4,3
+Baroness Rebuck,Labour,3,3
+Baroness Porter of Fulwood,Conservative,3,3
+Baroness Paul of Shepherd's Bush,Labour,4,3
+Baroness Northover,Liberal Democrat,3,3
+Baroness Neville-Jones,Conservative,3,3
+Baroness Neuberger,Crossbench,5,3
+Baroness Mobarik,Conservative,3,3
+Baroness MacLeod of Camusdarach,Labour,3,3
+Baroness Lawrence of Clarendon,Labour,3,3
+Baroness Lawlor,Conservative,3,3
+Baroness Hodge of Barking,Labour,4,3
+Baroness Harding of Winscombe,Conservative,3,3
+Baroness Hale of Richmond,Crossbench,4,3
+Baroness Fox of Buckley,Non-affiliated,3,3
+Baroness Finn,Conservative,3,3
+Baroness Finlay of Llandaff,Crossbench,4,3
+Baroness Bull,Crossbench,5,3
+Baroness Bousted,Labour,3,3
+Baroness Black of Strome,Crossbench,3,3
+Baroness Bertin,Conservative,3,3
+Baroness Benjamin,Liberal Democrat,3,3
+Baroness Bakewell,Labour,3,3
+Baroness Amos,Labour,4,3
+Viscount Colville of Culross,Crossbench,2,2
+The Lord Bishop of St Edmundsbury and Ipswich,Bishops,2,2
+The Lord Bishop of Southwell and Nottingham,Bishops,2,2
+The Lord Bishop of Sheffield,Bishops,2,2
+The Lord Bishop of Portsmouth,Bishops,2,2
+The Lord Bishop of Peterborough,Bishops,2,2
+The Lord Bishop of Manchester,Bishops,2,2
+The Lord Bishop of Leicester,Bishops,2,2
+The Lord Bishop of Hereford,Bishops,2,2
+The Lord Bishop of Coventry,Bishops,2,2
+The Lord Bishop of Chester,Bishops,2,2
+The Lord Bishop of Bath and Wells,Bishops,2,2
+The Lord Archbishop of York,Bishops,2,2
+The Lord Archbishop of Canterbury,Bishops,2,2
+The Earl of Minto,Conservative,2,2
+The Earl of Courtown,Conservative,2,2
+Lord Willis of Knaresborough,Liberal Democrat,2,2
+Lord Wigley,Plaid Cymru,2,2
+Lord Vaux of Harrowden,Crossbench,2,2
+Lord Trees,Crossbench,2,2
+Lord Thomas of Gresford,Liberal Democrat,3,2
+Lord Stoneham of Droxford,Liberal Democrat,4,2
+Lord Smith of Finsbury,Labour,2,2
+Lord Purvis of Tweed,Liberal Democrat,3,2
+Lord Pitkeathley of Camden Town,Labour,3,2
+Lord Patten of Barnes,Conservative,2,2
+Lord Palmer of Childs Hill,Liberal Democrat,3,2
+Lord Paddick,Non-affiliated,2,2
+Lord Murray of Blidworth,Conservative,2,2
+Lord McLoughlin,Conservative,2,2
+Lord McInnes of Kilwinning,Conservative,2,2
+Lord Lilley,Conservative,3,2
+Lord Leunig,Liberal Democrat,2,2
+Lord Leong,Labour,3,2
+Lord Lemos,Labour,4,2
+Lord Lehrfreund,Labour,2,2
+Lord Layard,Labour,2,2
+Lord Kennedy of Southwark,Labour,3,2
+Lord Katz,Labour,2,2
+Lord Jay of Ewelme,Crossbench,2,2
+Lord Isaac,Labour,2,2
+Lord Hunt of Wirral,Conservative,2,2
+Lord Houchen of High Leven,Conservative,2,2
+Lord Hobby,Non-affiliated,3,2
+Lord Heseltine,Conservative,2,2
+Lord Harper,Conservative,2,2
+Lord Hampton,Crossbench,2,2
+Lord Gascoigne,Conservative,2,2
+Lord Fox,Liberal Democrat,2,2
+Lord Faulkner of Worcester,Labour,2,2
+Lord Elliott of Ballinamallard,Ulster Unionist Party,2,2
+Lord Dubs,Labour,2,2
+Lord Dodds of Duncairn,Democratic Unionist Party,2,2
+Lord Davies of Gower,Conservative,2,2
+Lord Davidson of Glen Clova,Labour,2,2
+Lord Davey of Chalk Farm,Labour,2,2
+Lord Currie of Marylebone,Crossbench,2,2
+Lord Collins of Highbury,Labour,2,2
+Lord Coaker,Labour,2,2
+Lord Chartres,Crossbench,2,2
+Lord Carrington of Fulham,Conservative,2,2
+Lord Cameron of Lochiel,Conservative,2,2
+Lord Caine,Conservative,2,2
+Lord Boyd of Duncansby,Crossbench,2,2
+Lord Botham,Crossbench,4,2
+Lord Booth-Smith,Conservative,2,2
+Lord Barrow,Crossbench,2,2
+Lord Barber of Ainsdale,Labour,2,2
+Lord Ashcombe,Conservative,2,2
+Lord Alton of Liverpool,Crossbench,2,2
+Baroness Young of Old Scone,Non-affiliated,2,2
+Baroness Wyld,Conservative,3,2
+Baroness Winterton of Doncaster,Labour,2,2
+Baroness Williams of Trafford,Conservative,2,2
+Baroness Wilcox of Newport,Labour,2,2
+Baroness White of Tufnell Park,Crossbench,2,2
+Baroness Watkins of Tavistock,Crossbench,3,2
+Baroness Ussher,Labour,2,2
+Baroness Thornton,Labour,2,2
+Baroness Scotland of Asthal,Labour,2,2
+Baroness Sanderson of Welton,Conservative,2,2
+Baroness Royall of Blaisdon,Labour,2,2
+Baroness Ritchie of Downpatrick,Labour,2,2
+Baroness Prentis of Banbury,Conservative,2,2
+Baroness Pinnock,Liberal Democrat,2,2
+Baroness Penn,Conservative,2,2
+Baroness O'Neill of Bengarve,Crossbench,2,2
+Baroness O'Loan,Crossbench,2,2
+Baroness Nye,Labour,2,2
+Baroness Morgan of Drefelin,Labour,2,2
+Baroness Merron,Labour,2,2
+Baroness McAnea,Labour,2,2
+Baroness Manzoor,Conservative,3,2
+Baroness Mallalieu,Labour,2,2
+Baroness Lowe of Armley,Labour,2,2
+Baroness Lloyd of Effra,Labour,2,2
+Baroness Lister of Burtersett,Labour,2,2
+Baroness Levitt,Labour,3,2
+Baroness Kramer,Liberal Democrat,2,2
+Baroness Kitching of Penistone,Liberal Democrat,2,2
+Baroness Jenkin of Kennington,Conservative,2,2
+Baroness Jay of Paddington,Labour,2,2
+Baroness Hunter of Auchenreoch,Labour,3,2
+Baroness Hollins,Crossbench,2,2
+Baroness Hogg,Crossbench,2,2
+Baroness Helic,Conservative,2,2
+Baroness Hayter of Kentish Town,Labour,2,2
+Baroness Hallett,Crossbench,2,2
+Baroness Goldie,Conservative,2,2
+Baroness Garnham,Labour,2,2
+Baroness Garden of Frognal,Liberal Democrat,2,2
+Baroness Elliott of Whitburn Bay,Labour,2,2
+Baroness Eaton,Conservative,2,2
+Baroness Dacres of Lewisham,Labour,5,2
+Baroness D'Souza,Crossbench,2,2
+Baroness Carberry of Muswell Hill,Labour,2,2
+Baroness Browning,Conservative,2,2
+Baroness Brown of Silvertown,Labour,2,2
+Baroness Bloomfield of Hinton Waldrist,Conservative,2,2
+Baroness Blake of Leeds,Labour,2,2
+Baroness Barran,Conservative,2,2
+Baroness Anelay of St Johns,Conservative,2,2
+Baroness Alexander of Cleveden,Labour,3,2
+Viscount Hailsham,Conservative,2,1
+The Lord Bishop of Winchester,Bishops,1,1
+The Lord Bishop of Rochester,Bishops,1,1
+The Lord Bishop of Newcastle,Bishops,1,1
+The Lord Bishop of Gloucester,Bishops,1,1
+The Lord Bishop of Durham,Bishops,1,1
+The Lord Bishop of Derby,Bishops,1,1
+The Lord Bishop of Blackburn,Bishops,1,1
+The Earl of Clancarty,Crossbench,1,1
+Lord Young of Norwood Green,Labour,1,1
+Lord Young of Cookham,Conservative,1,1
+Lord Wrigglesworth,Liberal Democrat,2,1
+Lord Wormald,Crossbench,1,1
+Lord Woodley,Labour,1,1
+Lord Watson of Wyre Forest,Labour,1,1
+Lord Watson of Invergowrie,Labour,1,1
+Lord Wallace of Saltaire,Liberal Democrat,1,1
+Lord Walker of Aldringham,Crossbench,1,1
+Lord Wakeham,Conservative,1,1
+Lord Turnbull,Crossbench,1,1
+Lord Tunnicliffe,Labour,1,1
+Lord Touhig,Labour,1,1
+Lord Tope,Liberal Democrat,1,1
+Lord Taylor of Holbeach,Conservative,1,1
+Lord Stirrup,Crossbench,1,1
+Lord Stewart of Dirleton,Conservative,1,1
+Lord Stevenson of Balmacara,Labour,1,1
+Lord Stevens of Birmingham,Crossbench,2,1
+Lord Spellar,Labour,1,1
+Lord Sikka,Labour,1,1
+Lord Shinkwin,Conservative,1,1
+Lord Sharkey,Liberal Democrat,1,1
+Lord Sentamu,Crossbench,1,1
+Lord Sarwar,Labour,1,1
+Lord Sahota,Labour,1,1
+Lord Russell of Liverpool,Crossbench,1,1
+Lord Rowlands,Labour,1,1
+Lord Rooker,Labour,1,1
+Lord Rennard,Liberal Democrat,1,1
+Lord Reed of Allermuir,Crossbench,1,1
+Lord Prentis of Leeds,Labour,1,1
+Lord Pitt-Watson,Labour,3,1
+Lord Patel,Crossbench,1,1
+Lord Pack,Liberal Democrat,1,1
+Lord Norton of Louth,Conservative,1,1
+Lord Newby,Liberal Democrat,1,1
+Lord Neri,Labour,1,1
+Lord Naseby,Conservative,1,1
+Lord Murphy of Torfaen,Labour,1,1
+Lord Morrow,Democratic Unionist Party,1,1
+Lord Morgan,Labour,1,1
+Lord Moraes,Labour,1,1
+Lord Monks,Labour,1,1
+Lord Mohammed of Tinsley,Liberal Democrat,2,1
+Lord Mitchell,Labour,1,1
+Lord McNally,Liberal Democrat,1,1
+Lord McDonald of Salford,Crossbench,1,1
+Lord McColl of Dulwich,Conservative,1,1
+Lord McCobb,Liberal Democrat,1,1
+Lord Malloch-Brown,Crossbench,1,1
+Lord Maginnis of Drumglass,Independent Ulster Unionist,1,1
+Lord Llewellyn of Steep,Non-affiliated,1,1
+Lord Liddle,Labour,1,1
+Lord Lexden,Conservative,1,1
+Lord Leveson of Liverpool,Crossbench,1,1
+Lord Lennie,Labour,1,1
+Lord Kinnock,Labour,1,1
+Lord Khan of Tooting,Labour,1,1
+Lord Khan of Burnley,Labour,1,1
+Lord Jordan,Labour,1,1
+Lord Jones,Labour,1,1
+Lord Janvrin,Crossbench,2,1
+Lord Hutton of Furness,Labour,1,1
+Lord Hussain,Liberal Democrat,1,1
+Lord Hunt of Kings Heath,Labour,1,1
+Lord Howell of Guildford,Conservative,2,1
+Lord Hendy of Richmond Hill,Labour,1,1
+Lord Hay of Ballyore,Democratic Unionist Party,1,1
+Lord Harris of Peckham,Non-affiliated,1,1
+Lord Hardie,Crossbench,1,1
+Lord Hanson of Flint,Labour,1,1
+Lord Hannay of Chiswick,Crossbench,1,1
+Lord Hameed,Crossbench,1,1
+Lord Hall of Birkenhead,Crossbench,2,1
+Lord Hague of Richmond,Non-affiliated,1,1
+Lord Grocott,Labour,1,1
+Lord Griffiths of Burry Port,Labour,1,1
+Lord Green of Deddington,Crossbench,1,1
+Lord Grayling,Conservative,3,1
+Lord Godson,Conservative,1,1
+Lord Giddens,Labour,1,1
+Lord Geidt,Crossbench,1,1
+Lord Freud,Non-affiliated,1,1
+Lord Fowler,Crossbench,1,1
+Lord Foulkes of Cumnock,Labour,1,1
+Lord Forsyth of Drumlean,Lord Speaker,4,1
+Lord Filkin,Labour,1,1
+Lord Feldman of Elstree,Non-affiliated,1,1
+Lord Evans of Sealand,Labour,1,1
+Lord Evans of Guisborough,Conservative,1,1
+Lord Doyle,Non-affiliated,2,1
+Lord Docherty of Milngavie,Non-affiliated,2,1
+Lord Dholakia,Liberal Democrat,1,1
+Lord Dear,Crossbench,1,1
+Lord Davies of Brixton,Labour,1,1
+Lord Davies of Abersoch,Non-affiliated,1,1
+Lord Craig of Radley,Crossbench,1,1
+Lord Clark of Windermere,Labour,1,1
+Lord Case,Crossbench,1,1
+Lord Carter of Haslemere,Crossbench,1,1
+Lord Carey of Clifton,Crossbench,1,1
+Lord Campbell-Savours,Labour,1,1
+Lord Butler of Brockwell,Crossbench,1,1
+Lord Browne of Belmont,Democratic Unionist Party,1,1
+Lord Bradshaw,Liberal Democrat,1,1
+Lord Bowness,Crossbench,1,1
+Lord Blencathra,Conservative,1,1
+Lord Black of Brentwood,Conservative,1,1
+Lord Bichard,Crossbench,1,1
+Lord Best,Crossbench,1,1
+Lord Berkeley,Labour,1,1
+Lord Beith,Liberal Democrat,1,1
+Lord Beamish,Labour,1,1
+Lord Bates,Conservative,1,1
+Lord Barker of Battle,Non-affiliated,1,1
+Lord Bach,Labour,1,1
+Lord Babudu,Labour,2,1
+Lord Anderson of Swansea,Labour,1,1
+Lord Alderdice,Liberal Democrat,2,1
+Baroness Worthington,Crossbench,1,1
+Baroness Whitaker,Labour,1,1
+Baroness Walmsley,Liberal Democrat,1,1
+Baroness Vere of Norbiton,Conservative,2,1
+Baroness Vadera,Non-affiliated,1,1
+Baroness Tyler of Enfield,Liberal Democrat,1,1
+Baroness Twycross,Labour,1,1
+Baroness Thornhill,Liberal Democrat,1,1
+Baroness Thomas of Winchester,Liberal Democrat,1,1
+Baroness Teather,Liberal Democrat,2,1
+Baroness Taylor of Stevenage,Labour,1,1
+Baroness Symons of Vernham Dean,Labour,3,1
+Baroness Suttie,Liberal Democrat,1,1
+Baroness Stedman-Scott,Conservative,1,1
+Baroness Smith of Malvern,Labour,2,1
+Baroness Smith of Cluny,Labour,1,1
+Baroness Smith of Basildon,Labour,1,1
+Baroness Sherlock,Labour,1,1
+Baroness Shephard of Northwold,Conservative,1,1
+Baroness Shawcross-Wolfson,Conservative,1,1
+Baroness Shah,Labour,2,1
+Baroness Shafik,Crossbench,1,1
+Baroness Shackleton of Belgravia,Conservative,1,1
+Baroness Seccombe,Conservative,1,1
+Baroness Scott of Needham Market,Liberal Democrat,1,1
+Baroness Scott of Bybrook,Conservative,1,1
+Baroness Redfern,Conservative,1,1
+Baroness Rawlings,Conservative,1,1
+Baroness Ramsey of Wall Heath,Labour,3,1
+Baroness Rafferty,Labour,1,1
+Baroness Prosser,Labour,1,1
+Baroness Primarolo,Labour,1,1
+Baroness Pitkeathley,Labour,1,1
+Baroness Pidgeon,Liberal Democrat,1,1
+Baroness Pidding,Conservative,1,1
+Baroness Parminter,Liberal Democrat,1,1
+Baroness Osamor,Labour,1,1
+Baroness O'Neill of Bexley,Conservative,2,1
+Baroness O'Grady of Upper Holloway,Labour,1,1
+Baroness Nicholson of Winterbourne,Conservative,1,1
+Baroness Nichols of Selby,Labour,1,1
+Baroness Murphy,Crossbench,1,1
+Baroness Morris of Yardley,Labour,2,1
+Baroness Morgan of Ely,Labour,1,1
+Baroness Mone,Non-affiliated,1,1
+Baroness Monckton of Dallington Forest,Conservative,1,1
+Baroness Mills of Greenwich,Labour,1,1
+Baroness Miller of Chilthorne Domer,Liberal Democrat,1,1
+Baroness Meyer,Conservative,1,1
+Baroness McIntosh of Hudnall,Labour,1,1
+Baroness Maclean of Redditch,Conservative,1,1
+Baroness Mackenzie of Sherwood,Labour,1,1
+Baroness Ludford,Liberal Democrat,1,1
+Baroness Longfield,Non-affiliated,1,1
+Baroness Linforth,Labour,1,1
+Baroness Liddell of Coatdyke,Labour,1,1
+Baroness Laing of Elderslie,Conservative,1,1
+Baroness Kingsmill,Labour,1,1
+Baroness Kennedy of Cradley,Labour,3,1
+Baroness Jones of Whitchurch,Labour,1,1
+Baroness Jones of Moulsecoomb,Green Party,1,1
+Baroness Janke,Liberal Democrat,1,1
+Baroness Hyde of Bemerton,Labour,3,1
+Baroness Hussein-Ece,Liberal Democrat,1,1
+Baroness Humphreys,Liberal Democrat,1,1
+Baroness Hughes of Stretford,Labour,1,1
+Baroness Hooper,Conservative,1,1
+Baroness Hoey,Non-affiliated,1,1
+Baroness Hayman of Ullock,Labour,1,1
+Baroness Harris of Richmond,Liberal Democrat,1,1
+Baroness Hamwee,Liberal Democrat,1,1
+Baroness Griffin of Princethorpe,Labour,1,1
+Baroness Gray of Tottenham,Labour,1,1
+Baroness Goudie,Labour,1,1
+Baroness Golding,Labour,1,1
+Baroness Gill,Labour,1,1
+Baroness Gale,Labour,1,1
+Baroness Fullbrook,Conservative,1,1
+Baroness Foster of Oxton,Conservative,1,1
+Baroness Fookes,Conservative,1,1
+Baroness Fleet,Conservative,1,1
+Baroness Featherstone,Liberal Democrat,2,1
+Baroness Falkner of Margravine,Crossbench,3,1
+Baroness Doocey,Liberal Democrat,1,1
+Baroness Donaghy,Labour,1,1
+Baroness Crawley,Labour,1,1
+Baroness Coussins,Crossbench,1,1
+Baroness Coffey,Conservative,1,1
+Baroness Clark of Calton,Crossbench,1,1
+Baroness Chisholm of Owlpen,Non-affiliated,1,1
+Baroness Cass,Crossbench,1,1
+Baroness Carr of Walton-on-the-Hill,Non-affiliated,1,1
+Baroness Campbell of Surbiton,Crossbench,1,1
+Baroness Campbell of Loughborough,Crossbench,1,1
+Baroness Caine of Kentish Town,Labour,1,1
+Baroness Butler-Sloss,Crossbench,1,1
+Baroness Buscombe,Conservative,1,1
+Baroness Brinton,Liberal Democrat,1,1
+Baroness Bray of Coln,Conservative,1,1
+Baroness Bonham-Carter of Yarnbury,Liberal Democrat,1,1
+Baroness Blower,Labour,1,1
+Baroness Blackstone,Labour,1,1
+Baroness Bi,Labour,1,1
+Baroness Beckett,Labour,1,1
+Baroness Barker,Liberal Democrat,1,1
+Baroness Bakewell of Hardington Mandeville,Liberal Democrat,1,1
+Baroness Ashley of Lambeth,Labour,1,1
+Baroness Armstrong of Hill Top,Labour,1,1
+Baroness Antrobus,Labour,2,1
+Baroness Andrews,Labour,1,1
+Baroness Anderson of Stoke-on-Trent,Labour,2,1
+Baroness Adams of Craigielea,Labour,1,1
+Lord Wilson of Sedgefield,Labour,1,0
+Lord Whitehead,Labour,1,0
+Lord Parekh,Labour,1,0
+Lord McFall of Alcluith,Crossbench,1,0
+Lord Livermore,Labour,1,0
+Lord Hermer,Labour,1,0
+Lord Brooke of Alverthorpe,Labour,1,0
+Lord Baker of Dorking,Conservative,1,0
+Baroness Wheeler,Labour,1,0
+Baroness Warwick of Undercliffe,Labour,1,0
+Baroness Prashar,Crossbench,1,0
+Baroness Morris of Bolton,Conservative,1,0
+Baroness Leaman,Liberal Democrat,1,0
+Baroness Healy of Primrose Hill,Labour,1,0
+Baroness Hayman,Crossbench,1,0
+Baroness Grender,Liberal Democrat,1,0
+Baroness Curran,Labour,6,0
+Baroness Cox,Crossbench,1,0
+Baroness Chapman of Darlington,Labour,1,0

@@ -15,6 +15,30 @@ jobs:
           python-version: '3.11'
       - run: pip install pandas requests
       - run: python scraper.py
+      - run: python lords_scraper.py
+      - name: Check for new Lords register changes
+        run: |
+          python << 'EOF'
+          import sqlite3
+          import pandas as pd
+          from datetime import datetime, timedelta
+
+          conn = sqlite3.connect('data/mp_earnings.db')
+          yesterday = (datetime.now() - timedelta(days=1)).isoformat()
+
+          new = pd.read_sql_query("""
+              SELECT member, category, change_type, new_value
+              FROM lords_changes
+              WHERE detected_at > ?
+          """, conn, params=(yesterday,))
+
+          if len(new) > 0:
+              print(f"🏛️ {len(new)} LORDS REGISTER CHANGES:")
+              for _, row in new.head(50).iterrows():
+                  print(f"::notice::[{row['change_type']}] {row['member']} - {row['category']}")
+          else:
+              print("✅ No new Lords register changes")
+          EOF
       - name: Check for Reform/Lowe updates
         run: |
           python << 'EOF'
