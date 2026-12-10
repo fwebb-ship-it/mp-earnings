@@ -1,4 +1,5 @@
 id,interest_id,change_type,detected_at,old_value,new_value,member,category
+5304,48756,new,2026-12-10T21:58:53.444351,,"Invite received from UK Finance to UK Finance’s Annual Dinner, Guildhall, London, 18 November 2026",Baroness Penn,"Category 6: Gifts, benefits and hospitality"
 17,10080,new,2026-12-10T11:37:04.649319,,"Occasional speaker, JLA Speaker Bureau (specialist agency for keynote and after-dinner speakers)",Lord Adonis,Category 1: Remunerated employment etc.
 18,11010,new,2026-12-10T11:37:04.649319,,Royalties are received as author of various books,Lord Adonis,Category 1: Remunerated employment etc.
 19,37182,new,2026-12-10T11:37:04.649319,,"Contributing Editor, Prospect Magazine",Lord Adonis,Category 1: Remunerated employment etc.
@@ -508,4 +509,3 @@ Frontier IP (invests in technology-based spin out companies)",Baroness Brown of 
 513,43330,new,2026-12-10T11:37:04.649319,,SATMAP Inc (trading as Afiniti) (communications technology),Lord Browne of Madingley,Category 2: Shareholdings etc. (b)
 514,43331,new,2026-12-10T11:37:04.649319,,Avathon (artificial intelligence),Lord Browne of Madingley,Category 2: Shareholdings etc. (b)
 515,43332,new,2026-12-10T11:37:04.649319,,Voyager Labs Limited (application of artificial intelligence to study of human behaviour),Lord Browne of Madingley,Category 2: Shareholdings etc. (b)
-516,43334,new,2026-12-10T11:37:04.649319,,Allurion (medical technology),Lord Browne of Madingley,Category 2: Shareholdings etc. (b)
