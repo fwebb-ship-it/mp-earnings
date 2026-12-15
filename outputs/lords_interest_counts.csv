@@ -73,7 +73,6 @@ Lord Ranger of Northwood,Conservative,17,14
 Lord Mott,Conservative,15,14
 Lord Markham,Conservative,15,14
 Lord Grade of Yarmouth,Conservative,17,14
-Lord Deben,Conservative,16,14
 Lord Ahmad of Wimbledon,Conservative,15,14
 Baroness Warsi,Non-affiliated,15,14
 Baroness McGregor-Smith,Non-affiliated,14,14
@@ -84,6 +83,7 @@ Lord McNicol of West Kilbride,Labour,14,13
 Lord McConnell of Glenscorrodale,Labour,13,13
 Lord Marks of Hale,Conservative,13,13
 Lord Fuller,Conservative,17,13
+Lord Deben,Conservative,16,13
 Baroness Foster of Aghadrumsee,Non-affiliated,14,13
 Viscount Camrose,Conservative,13,12
 The Duke of Wellington,Crossbench,12,12
@@ -125,6 +125,7 @@ Lord Cameron of Dillington,Crossbench,10,10
 Lord Alli,Labour,11,10
 Lord Adebowale,Crossbench,10,10
 Baroness McIntosh of Pickering,Conservative,10,10
+Baroness Hodgson of Abinger,Conservative,10,10
 Baroness Harman,Labour,13,10
 Lord Verjee,Liberal Democrat,10,9
 Lord Turner of Ecchinswell,Crossbench,9,9
@@ -147,7 +148,6 @@ Lord Brownlow of Shurlock Row,Conservative,12,9
 Lord Bird,Crossbench,9,9
 Lord Bellingham,Conservative,9,9
 Baroness May of Maidenhead,Conservative,9,9
-Baroness Hodgson of Abinger,Conservative,9,9
 Baroness Fairhead,Crossbench,9,9
 Baroness Cavendish of Little Venice,Crossbench,10,9
 Baroness Blackwood of North Oxford,Conservative,9,9
@@ -203,7 +203,9 @@ Baroness Berger,Labour,8,7
 Viscount Chandos,Labour,7,6
 The Earl of Kinnoull,Crossbench,7,6
 Lord Wood of Anfield,Labour,10,6
+Lord Wolfson of Tredegar,Conservative,7,6
 Lord West of Spithead,Labour,6,6
+Lord Walney,Crossbench,8,6
 Lord Tugendhat,Conservative,8,6
 Lord Teverson,Liberal Democrat,7,6
 Lord Tarassenko,Crossbench,6,6
@@ -247,8 +249,6 @@ The Lord Bishop of Norwich,Bishops,5,5
 Lord Young of Old Windsor,Crossbench,5,5
 Lord Woolley of Woodford,Crossbench,5,5
 Lord Woolf,Crossbench,5,5
-Lord Wolfson of Tredegar,Conservative,6,5
-Lord Walney,Crossbench,7,5
 Lord Waldegrave of North Hill,Conservative,5,5
 Lord Vallance of Balham,Labour,6,5
 Lord Stern of Brentford,Crossbench,6,5
@@ -282,6 +282,7 @@ Lord Addington,Liberal Democrat,5,5
 Earl Howe,Conservative,5,5
 Baroness Young of Hornsey,Crossbench,6,5
 Baroness Wheatcroft,Crossbench,5,5
+Baroness Uddin,Non-affiliated,5,5
 Baroness Sugg,Conservative,5,5
 Baroness Smith of Newnham,Liberal Democrat,5,5
 Baroness Sater,Conservative,5,5
@@ -332,7 +333,6 @@ Lord Bassam of Brighton,Labour,4,4
 Lord Bailey of Paddington,Conservative,4,4
 Lord Arbuthnot of Edrom,Conservative,4,4
 Earl Russell,Liberal Democrat,4,4
-Baroness Uddin,Non-affiliated,4,4
 Baroness Taylor of Bolton,Labour,4,4
 Baroness Stuart of Edgbaston,Crossbench,4,4
 Baroness Stroud,Conservative,4,4
@@ -418,7 +418,6 @@ Baroness Fox of Buckley,Non-affiliated,3,3
 Baroness Finn,Conservative,3,3
 Baroness Finlay of Llandaff,Crossbench,4,3
 Baroness Bull,Crossbench,5,3
-Baroness Bousted,Labour,3,3
 Baroness Black of Strome,Crossbench,3,3
 Baroness Bertin,Conservative,3,3
 Baroness Benjamin,Liberal Democrat,3,3
@@ -541,6 +540,7 @@ Baroness D'Souza,Crossbench,2,2
 Baroness Carberry of Muswell Hill,Labour,2,2
 Baroness Browning,Conservative,2,2
 Baroness Brown of Silvertown,Labour,2,2
+Baroness Bousted,Labour,3,2
 Baroness Bloomfield of Hinton Waldrist,Conservative,2,2
 Baroness Blake of Leeds,Labour,2,2
 Baroness Barran,Conservative,2,2
