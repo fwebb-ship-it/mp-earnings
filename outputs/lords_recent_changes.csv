@@ -1,4 +1,28 @@
 id,interest_id,change_type,detected_at,old_value,new_value,member,category
+5313,48167,amended,2026-12-16T01:55:59.300059,Teaching a law course at London School of Economics and Political Science (LSE),Teaching a law course at London School of Economics and Political Science (LSE) (interest ceased 11 December 2026),Baroness Chakrabarti,Category 1: Remunerated employment etc.
+5314,48167,ceased,2026-12-16T01:55:59.300059,,Teaching a law course at London School of Economics and Political Science (LSE) (interest ceased 11 December 2026),Baroness Chakrabarti,Category 1: Remunerated employment etc.
+5315,45632,amended,2026-12-16T01:55:59.300059,"Director, Carwyn Jones Limited (personal services company)
+(through Carwyn Jones Limited the member is:
+adviser, Business News Wales;
+senior counsel, NorthPoint Strategy (public affairs) (interest ceased 31 May 2026);
+chair, Advisory Board, Mentra Ventures (financial services) (interest ceased 2 February 2026);
+lay member, Complaints Committee, Independent Press Standards Organisation;
+chair, Food, Farming and Countryside Commission Wales, and director, FFCC Limited;
+director, PitchandCo Ltd (training company);
+strategic adviser for Wales, Working Options (careers and educational advice for young people);
+strategic adviser, Lancer Scott Limited (building and construction);
+Commissioner, Bailiwick Commission, Guernsey, Alderney and Sark (government advice);
+in receipt of occasional broadcast fees from the BBC; and
+in receipt of occasional fees for presentations for Stuart Davies Consulting)","Director, Carwyn Jones Limited (personal services company) (through Carwyn Jones Limited the member is: Adviser, Business News Wales; Senior Counsel, NorthPoint Strategy (public affairs) (interest ceased 31 May 2026); Chair, Advisory Board, Mentra Ventures (financial services) (interest ceased 2 February 2026);
+Lay member, Complaints Committee, Independent Press Standards Organisation; Chair, Food, Farming and Countryside Commission Wales, and Director, FFCC Limited; Director, PitchandCo Ltd (training company);
+Strategic Adviser for Wales, Working Options (careers and educational advice for young people); Strategic Adviser, Lancer Scott Limited (building and construction); Commissioner, Bailiwick Commission, Guernsey, Alderney and Sark (government advice);
+in receipt of occasional broadcast fees from the BBC and Times Radio; and in receipt of occasional fees for presentations for Stuart Davies Consulting)",Lord Jones of Penybont,Category 1: Remunerated employment etc.
+5316,48770,new,2026-12-16T01:55:59.300059,,"Visit to Berlin, Germany, 13-16 December 2026, to attend conference; travel and accommodation costs paid by Institute of Cultural Diplomacy",Lord Jones of Penybont,Category 5: Overseas visits
+5317,48765,new,2026-12-16T01:55:59.300059,,"Speaking engagement, 11 November 2026, fireside chat, Omnicom (marketing and sales), London",Baroness Sarpong,Category 1: Remunerated employment etc.
+5318,48766,new,2026-12-16T01:55:59.300059,,"Speaking engagement, 16 November 2026, workshop for Puig (beauty and fashion), London",Baroness Sarpong,Category 1: Remunerated employment etc.
+5319,48767,new,2026-12-16T01:55:59.300059,,"Speaking engagement, 18 November 2026, fireside chat, Marsh Risk, London",Baroness Sarpong,Category 1: Remunerated employment etc.
+5320,48768,new,2026-12-16T01:55:59.300059,,"Speaking engagement, 19 November 2026, lecture for Lane Clark & Peacock LLP, London",Baroness Sarpong,Category 1: Remunerated employment etc.
+5321,48769,new,2026-12-16T01:55:59.300059,,"Speaking engagement, 26 November 2026, conference host for CapCut (video, photo and AI editing platform), London",Baroness Sarpong,Category 1: Remunerated employment etc.
 5305,47824,amended,2026-12-15T00:37:45.009905,"Consultant, Police Federation of England & Wales","Consultant, Police Federation of England & Wales (interest ceased 14 December 2026)",Baroness Bousted,Category 1: Remunerated employment etc.
 5306,47824,ceased,2026-12-15T00:37:45.009905,,"Consultant, Police Federation of England & Wales (interest ceased 14 December 2026)",Baroness Bousted,Category 1: Remunerated employment etc.
 5307,39347,amended,2026-12-15T00:37:45.009905,Sancroft International Ltd has been asked by Bain & Company (management consultants) to work with them in advising the Qatari Government on their sustainability programme,Sancroft International Ltd has been asked by Bain & Company (management consultants) to work with them in advising the Qatari Government on their sustainability programme (interest ceased 9 December 2026),Lord Deben,Category 1: Remunerated employment etc.
@@ -500,12 +524,3 @@ Frontier IP (invests in technology-based spin out companies)",Baroness Brown of 
 497,43312,new,2026-12-10T11:37:04.649319,,"Member, Advisory Board, Giant Ventures (venture capital)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
 498,43313,new,2026-12-10T11:37:04.649319,,"Member, Advisory Board, Terrestrial Energy (integral molten salt reactor energy company)
 ",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-499,43314,new,2026-12-10T11:37:04.649319,,"Member, Advisory Board, Hyperloop Transportation Technologies",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-500,43315,new,2026-12-10T11:37:04.649319,,"Member, Advisory Board, International Environmental Standards PBC (greenhouse gas emissions measurement, monitoring and reporting)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-501,43316,new,2026-12-10T11:37:04.649319,,"Member, Advisory Board, Kayrros SAS (predictive analytics for energy markets)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-502,43317,new,2026-12-10T11:37:04.649319,,"Member, Board of Advisors, Angeleno Group (private equity; energy and power)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-503,43640,new,2026-12-10T11:37:04.649319,,"Independent Chair and Non-executive Director, Carbonplace Limited (transaction and settlement network for voluntary carbon credit market) (remunerated but fees are donated to John Browne Charitable Trust without being received by member) (interest ceased 11 September 2026)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-504,48682,new,2026-12-10T11:37:04.649319,,"Chairman, Xyme Limited (AI-designed enzymes and chemistry)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-505,48683,new,2026-12-10T11:37:04.649319,,"Adviser, Cusp AI Limited (builds an AI-powered platform for discovering and designing new materials from scratch) (unremunerated but member has share options)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-506,43321,new,2026-12-10T11:37:04.649319,,Beyondnetzero Limited (holds intellectual property),Lord Browne of Madingley,Category 2: Shareholdings etc. (a)
-507,43322,new,2026-12-10T11:37:04.649319,,Madingley Group LLP (partnership between Madingley Limited and member; also receives funds for consultancy work undertaken by member),Lord Browne of Madingley,Category 2: Shareholdings etc. (a)
