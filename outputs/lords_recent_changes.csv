@@ -1,4 +1,10 @@
 id,interest_id,change_type,detected_at,old_value,new_value,member,category
+5329,48757,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 28 October 2026, Q&A with audience on politics, Columbia Threadneedle, London (payment received 17 December 2026)",Baroness Hazarika,Category 1: Remunerated employment etc.
+5330,48758,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 3 December 2026, End of year review panellist, IPSOS, London",Baroness Hazarika,Category 1: Remunerated employment etc.
+5331,48759,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 3 December 2026, Hosted event for Elba Hope Foundation, London",Baroness Hazarika,Category 1: Remunerated employment etc.
+5332,48760,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 8 December 2026, End of year review panellist, DLA Piper, London",Baroness Hazarika,Category 1: Remunerated employment etc.
+5333,48773,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 3 December 2026, future of UK payments, WA Communications, London",Lord Holmes of Richmond,Category 1: Remunerated employment etc.
+5334,48774,new,2026-12-17T12:25:20.905260,,"Speaking engagement, 7 December 2026, UK South Korea AI hackathon launch, Co- Labs Global, London",Lord Holmes of Richmond,Category 1: Remunerated employment etc.
 5322,47227,amended,2026-12-16T16:43:25.929224,"The member received £33,000 in professional fees as a barrister from the government of Gibraltar, 2 December 2025 and £7,500 on 20 November 2026","The member received £7,500 in professional fees as a barrister from the government of Gibraltar, 20 November 2026",Lord Pannick,Category 1: Remunerated employment etc.
 5323,37566,amended,2026-12-16T16:43:25.929224,"Independent non-executive director, Babcock International Group (defence, aerospace and security)","Independent Non-executive Director, Babcock International Group (defence, aerospace and security)",Lord Parker of Minsmere,Category 1: Remunerated employment etc.
 5324,46363,amended,2026-12-16T16:43:25.929224,"Independent non-executive director, Vertical Aerospace Ltd","Independent Non-executive Director, Vertical Aerospace Ltd",Lord Parker of Minsmere,Category 1: Remunerated employment etc.
@@ -517,9 +523,3 @@ Frontier IP (invests in technology-based spin out companies)",Baroness Brown of 
 483,45531,new,2026-12-10T11:37:04.649319,,"Joint owner of commercial property in Bavaria, Germany, from which rental income is received",Baroness Brown of Silvertown,Category 3: Land and property
 484,45532,new,2026-12-10T11:37:04.649319,,Part-owner of residential property in Cumbria from which rental income is received,Baroness Brown of Silvertown,Category 3: Land and property
 485,44850,new,2026-12-10T11:37:04.649319,,No registrable interests,Lord Browne of Belmont,Nil
-486,43299,new,2026-12-10T11:37:04.649319,,"Director, Madingley Limited (consulting services)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-487,43300,new,2026-12-10T11:37:04.649319,,"Director, Avathon (artificial intelligence)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-488,43302,new,2026-12-10T11:37:04.649319,,"Non-executive Director, Venterra Group Plc (wind energy development)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-489,43303,new,2026-12-10T11:37:04.649319,,"Adviser, NEOS GeoSolutions (oil and gas services provider)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-490,43305,new,2026-12-10T11:37:04.649319,,"Book royalties received from Weidenfeld & Nicholson, Random House, HarperCollins, Bloomsbury and Pegasus",Lord Browne of Madingley,Category 1: Remunerated employment etc.
-491,43306,new,2026-12-10T11:37:04.649319,,"Chairman, BeyondNetZero (climate investing)",Lord Browne of Madingley,Category 1: Remunerated employment etc.
