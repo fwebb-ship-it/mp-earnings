@@ -35,6 +35,7 @@ Lord Johnson of Lainston,Conservative,32,27
 Lord Goldsmith,Labour,28,27
 Lord Gove,Conservative,27,26
 Lord Haughey,Labour,28,25
+Lord Sterling of Plaistow,Conservative,24,24
 Lord Farmer,Conservative,26,24
 Lord Prior of Brampton,Conservative,26,23
 Lord Marland,Conservative,24,23
@@ -42,7 +43,6 @@ Lord Finkelstein,Conservative,23,23
 Baroness Grey-Thompson,Crossbench,25,23
 Lord Darroch of Kew,Crossbench,23,22
 Lord Allen of Kensington,Labour,23,22
-Lord Sterling of Plaistow,Conservative,21,21
 Baroness Sarpong,Labour,21,21
 Lord Stevens of Kirkwhelpington,Crossbench,20,20
 Lord Willetts,Conservative,22,19
@@ -178,6 +178,7 @@ Lord Rees of Ludlow,Crossbench,8,7
 Lord Price,Conservative,7,7
 Lord Patten,Conservative,8,7
 Lord O'Donnell,Crossbench,7,7
+Lord Nagaraju,Labour,8,7
 Lord Moore of Etchingham,Non-affiliated,8,7
 Lord Lingfield,Conservative,7,7
 Lord Levy,Labour,7,7
@@ -216,7 +217,6 @@ Lord Reid of Cardowan,Labour,6,6
 Lord Rees of Easton,Labour,7,6
 Lord Petterson,Liberal Democrat,6,6
 Lord Neuberger of Abbotsbury,Crossbench,6,6
-Lord Nagaraju,Labour,7,6
 Lord McTague,Labour,6,6
 Lord Loomba,Crossbench,8,6
 Lord Lisvane,Crossbench,6,6
@@ -324,7 +324,6 @@ Lord Forbes of Newcastle,Labour,4,4
 Lord Evans of Watford,Non-affiliated,4,4
 Lord Eames,Crossbench,4,4
 Lord Duvall,Labour,4,4
-Lord Dixon of Jericho,Liberal Democrat,4,4
 Lord Cryer,Labour,4,4
 Lord Crisp,Crossbench,4,4
 Lord Birt,Crossbench,4,4
@@ -383,6 +382,7 @@ Lord Foster of Bath,Liberal Democrat,3,3
 Lord Faulks,Non-affiliated,4,3
 Lord Evans of Rainow,Conservative,3,3
 Lord Empey,Ulster Unionist Party,3,3
+Lord Dixon of Jericho,Liberal Democrat,4,3
 Lord Clement-Jones,Liberal Democrat,3,3
 Lord Cashman,Non-affiliated,3,3
 Lord Bruce of Bennachie,Liberal Democrat,3,3
