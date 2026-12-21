@@ -36,10 +36,10 @@ Lord Goldsmith,Labour,28,27
 Lord Gove,Conservative,27,26
 Lord Haughey,Labour,28,25
 Lord Sterling of Plaistow,Conservative,24,24
+Lord Finkelstein,Conservative,24,24
 Lord Farmer,Conservative,26,24
 Lord Prior of Brampton,Conservative,26,23
 Lord Marland,Conservative,24,23
-Lord Finkelstein,Conservative,23,23
 Baroness Grey-Thompson,Crossbench,25,23
 Lord Darroch of Kew,Crossbench,23,22
 Lord Allen of Kensington,Labour,23,22
@@ -285,6 +285,7 @@ Baroness Wheatcroft,Crossbench,5,5
 Baroness Uddin,Non-affiliated,5,5
 Baroness Sugg,Conservative,5,5
 Baroness Smith of Newnham,Liberal Democrat,5,5
+Baroness Smith of Llanfaes,Plaid Cymru,5,5
 Baroness Sater,Conservative,5,5
 Baroness Owen of Alderley Edge,Conservative,5,5
 Baroness Nargund,Labour,5,5
@@ -336,7 +337,6 @@ Baroness Taylor of Bolton,Labour,4,4
 Baroness Stuart of Edgbaston,Crossbench,4,4
 Baroness Stroud,Conservative,4,4
 Baroness Spielman,Conservative,4,4
-Baroness Smith of Llanfaes,Plaid Cymru,4,4
 Baroness Kennedy of The Shaws,Labour,5,4
 Baroness Fall,Conservative,4,4
 Baroness Drake,Labour,4,4
@@ -465,6 +465,7 @@ Lord Katz,Labour,2,2
 Lord Jay of Ewelme,Crossbench,2,2
 Lord Isaac,Labour,2,2
 Lord Hunt of Wirral,Conservative,2,2
+Lord Hunt of Kings Heath,Labour,2,2
 Lord Houchen of High Leven,Conservative,2,2
 Lord Hobby,Non-affiliated,3,2
 Lord Heseltine,Conservative,2,2
@@ -620,7 +621,6 @@ Lord Jones,Labour,1,1
 Lord Janvrin,Crossbench,2,1
 Lord Hutton of Furness,Labour,1,1
 Lord Hussain,Liberal Democrat,1,1
-Lord Hunt of Kings Heath,Labour,1,1
 Lord Howell of Guildford,Conservative,2,1
 Lord Hendy of Richmond Hill,Labour,1,1
 Lord Hay of Ballyore,Democratic Unionist Party,1,1
