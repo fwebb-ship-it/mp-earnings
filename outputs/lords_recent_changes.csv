@@ -1,4 +1,8 @@
 id,interest_id,change_type,detected_at,old_value,new_value,member,category
+5348,48783,new,2026-12-29T14:35:42.196528,,"Visit to Israel, 22-24 November 2026, as part of delegation organised by European Leadership Network (ELNET UK); travel, accommodation and subsistence met by ELNET",Baroness Foster of Oxton,Category 5: Overseas visits
+5349,48785,new,2026-12-29T14:35:42.196528,,Tesco plc (retail),Lord Hayward,Category 2: Shareholdings etc. (b)
+5350,48166,amended,2026-12-29T14:35:42.196528,"Strategy Consultant, Peer Hunt LLP (investment bank)","Strategy Consultant, Peel Hunt LLP (investment bank)",Baroness Martin of Brockley,Category 1: Remunerated employment etc.
+5351,48784,new,2026-12-29T14:35:42.196528,,"Visit to Doha, Qatar, 3-7 December 2026, to attend Doha Forum 2026; flights and accommodation costs paid by Doha Forum",Lord McConnell of Glenscorrodale,Category 5: Overseas visits
 5347,48782,new,2026-12-22T13:31:06.577884,,"Visit to Doha, Qatar, 5-6 December 2026, to attend Doha Forum and meetings with Qatari and other government officials; travel and accommodation costs paid by Ministry of Foreign Affairs, State of Qatar",Lord Purvis of Tweed,Category 5: Overseas visits
 5344,48780,new,2026-12-21T14:18:32.718225,,"Speaking engagement, 8 December 2026, DLA Piper, London ",Lord Finkelstein,Category 1: Remunerated employment etc.
 5345,48779,new,2026-12-21T14:18:32.718225,,"Hospitality received from Knighthead Capital Management (promoter of Birmingham Sports Quarter) for Birmingham City v West Ham football match, 19 December 2026",Lord Hunt of Kings Heath,"Category 6: Gifts, benefits and hospitality"
@@ -518,7 +522,3 @@ in receipt of occasional broadcast fees from the BBC and Times Radio; and in rec
 466,48162,new,2026-12-10T11:37:04.649319,,"Two tickets and hospitality received from The Football Association for Bon Jovi concert at Wembley Stadium, 9 September 2026",Lord Brennan of Canton,"Category 6: Gifts, benefits and hospitality"
 467,48220,new,2026-12-10T11:37:04.649319,,"Two tickets and hospitality received from The Ivors Academy to attend The Ivors Academy Honours awards ceremony 2026 at InterContinental London Park Lane hotel, London, 1 October 2026",Lord Brennan of Canton,"Category 6: Gifts, benefits and hospitality"
 468,48740,new,2026-12-10T11:37:04.649319,,"Two tickets and hospitality received from The Ivors Academy to attend The Ivors Composer awards ceremony 2026 at JW Marriott Grosvenor House hotel, London, 17 November 2026",Lord Brennan of Canton,"Category 6: Gifts, benefits and hospitality"
-469,30763,new,2026-12-10T11:37:04.649319,,"Senior Adviser to the Group Executive Chairman, Banco Santander",Lord Bridges of Headley,Category 1: Remunerated employment etc.
-470,45135,new,2026-12-10T11:37:04.649319,,"Director, Cathew Limited (property company)",Lord Bridges of Headley,Category 1: Remunerated employment etc.
-471,35044,new,2026-12-10T11:37:04.649319,,Banco Santander SA (banking),Lord Bridges of Headley,Category 2: Shareholdings etc. (b)
-472,45136,new,2026-12-10T11:37:04.649319,,Cathew Limited (property company),Lord Bridges of Headley,Category 2: Shareholdings etc. (b)

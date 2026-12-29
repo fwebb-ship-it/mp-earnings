@@ -71,6 +71,7 @@ Lord Young of Acton,Conservative,14,14
 Lord Reay,Conservative,15,14
 Lord Ranger of Northwood,Conservative,17,14
 Lord Mott,Conservative,15,14
+Lord McConnell of Glenscorrodale,Labour,14,14
 Lord Markham,Conservative,15,14
 Lord Grade of Yarmouth,Conservative,17,14
 Lord Ahmad of Wimbledon,Conservative,15,14
@@ -80,7 +81,6 @@ Baroness Batters,Crossbench,14,14
 Lord Strasburger,Liberal Democrat,19,13
 Lord Sedwill,Crossbench,14,13
 Lord McNicol of West Kilbride,Labour,14,13
-Lord McConnell of Glenscorrodale,Labour,13,13
 Lord Marks of Hale,Conservative,13,13
 Lord Fuller,Conservative,17,13
 Lord Deben,Conservative,16,13
@@ -93,6 +93,7 @@ Lord Kirkham,Conservative,13,12
 Lord Kempsell,Conservative,14,12
 Lord Howard of Rising,Conservative,14,12
 Lord Houghton of Richmond,Crossbench,13,12
+Lord Hayward,Conservative,13,12
 Lord Goldsmith of Richmond Park,Conservative,12,12
 Baroness Greenfield,Crossbench,12,12
 Baroness Altmann,Non-affiliated,13,12
@@ -109,7 +110,6 @@ Lord O'Shaughnessy,Conservative,11,11
 Lord Macpherson of Earl's Court,Crossbench,13,11
 Lord Kilclooney,Crossbench,11,11
 Lord Jack of Courance,Conservative,11,11
-Lord Hayward,Conservative,12,11
 Lord Harrington of Watford,Non-affiliated,16,11
 Lord Evans of Weardale,Crossbench,12,11
 Lord Dannatt,Crossbench,11,11
@@ -534,6 +534,7 @@ Baroness Hallett,Crossbench,2,2
 Baroness Goldie,Conservative,2,2
 Baroness Garnham,Labour,2,2
 Baroness Garden of Frognal,Liberal Democrat,2,2
+Baroness Foster of Oxton,Conservative,2,2
 Baroness Elliott of Whitburn Bay,Labour,2,2
 Baroness Eaton,Conservative,2,2
 Baroness Dacres of Lewisham,Labour,5,2
@@ -753,7 +754,6 @@ Baroness Golding,Labour,1,1
 Baroness Gill,Labour,1,1
 Baroness Gale,Labour,1,1
 Baroness Fullbrook,Conservative,1,1
-Baroness Foster of Oxton,Conservative,1,1
 Baroness Fookes,Conservative,1,1
 Baroness Fleet,Conservative,1,1
 Baroness Featherstone,Liberal Democrat,2,1
